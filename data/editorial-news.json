@@ -1,6 +1,6 @@
 {
-  "version": 13,
-  "updatedAt": "2026-12-08T12:17:01.540Z",
+  "version": 14,
+  "updatedAt": "2026-12-08T12:17:10.157Z",
   "news": [
     {
       "id": "tongi-extortion-hasan-mia",
@@ -52,7 +52,7 @@
       "link": "\/news\/thy-recruitment-2026",
       "html": "",
       "youtube": "",
-      "enabled": true,
+      "enabled": false,
       "editorial": true
     }
   ]
