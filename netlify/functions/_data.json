@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-10T20:31:18.409Z",
-  "version": 3849,
-  "updatedAt": "2026-12-10T19:31:11.339Z",
+  "generatedAt": "2026-12-10T20:46:18.607Z",
+  "version": 3850,
+  "updatedAt": "2026-12-10T20:46:08.762Z",
   "settings": {
     "siteName": "বাংলা নিউজ এডিশন",
     "remoteConfigUrl": "https://raw.githubusercontent.com/oumaboy93-alt/bangla-news-edition/main/data/bne-config.json",
@@ -59,7 +59,301 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-08-22T08:18:00.000Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
+    },
+    {
+      "id": "rssda319b6c9b7b6b",
+      "slug": "তিন-দিনের-মধ্যে-প্রচারসামগ্রী-সরানোর-নির",
+      "title": "তিন দিনের মধ্যে প্রচারসামগ্রী সরানোর নির্দেশ ইসির",
+      "summary": "&lt;a href=\"https://news.google.com/rss/articles/CBMiU0FVX3lxTE9nWlN5bzZFdTRuc3BiVkpjTDk4dTJXVFJQZGRBb0gtMUNYdDZfR3h3akhkUTc3cnVoU1hraENpeF9qdVgzeXVtNTNuVV9YeEFzNi1j?oc=5\" target=\"_blank\"&gt;তিন দিনের মধ্যে প্রচারসামগ্রী সরানোর নির্দেশ ইসির&lt;/a&gt;&nbsp;&nbsp;&lt;font color=\"#6f6f6f\"&gt;Jugantor&l",
+      "body": "<p>&amp;lt;a href=&quot;https://news.google.com/rss/articles/CBMiU0FVX3lxTE9nWlN5bzZFdTRuc3BiVkpjTDk4dTJXVFJQZGRBb0gtMUNYdDZfR3h3akhkUTc3cnVoU1hraENpeF9qdVgzeXVtNTNuVV9YeEFzNi1j?oc=5&quot; target=&quot;_blank&quot;&amp;gt;তিন দিনের মধ্যে প্রচারসামগ্রী সরানোর নির্দেশ ইসির&amp;lt;/a&amp;gt;&amp;nbsp;&amp;nbsp;&amp;lt;font color=&quot;#6f6f6f&quot;&amp;gt;Jugantor&amp;lt;/font&amp;gt;</p>\n<p style=\"margin-top:20px;padding-top:14px;border-top:1px solid #e3e3e3;font-size:.94em;color:#444\">মূল খবর: <a href=\"https://news.google.com/rss/articles/CBMiU0FVX3lxTE9nWlN5bzZFdTRuc3BiVkpjTDk4dTJXVFJQZGRBb0gtMUNYdDZfR3h3akhkUTc3cnVoU1hraENpeF9qdVgzeXVtNTNuVV9YeEFzNi1j?oc=5\" rel=\"nofollow noopener\" target=\"_blank\" style=\"color:#c8102e;text-decoration:none;font-weight:600\">যুগান্তর</a></p>",
+      "category": "জাতীয়",
+      "tags": [
+        "যুগান্তর"
+      ],
+      "image": "images/national.jpg",
+      "og_image": "",
+      "editorial": false,
+      "imageCredit": "যুগান্তর",
+      "imageSourceUrl": "",
+      "ogImageWidth": 0,
+      "ogImageHeight": 0,
+      "author": "ডেস্ক",
+      "published_at": "2026-12-10T20:17:49.110Z",
+      "updated_at": "2026-12-10T20:46:08.762Z"
+    },
+    {
+      "id": "rss3432f5586f4965",
+      "slug": "তানজিদের-সেঞ্চুরি-নয়-জিতল-ব্রেভিসের-ঝোড়ো",
+      "title": "তানজিদের সেঞ্চুরি নয়, জিতল ব্রেভিসের ঝোড়ো ফিফটি",
+      "summary": "ওই ব্যাটসম্যানের দল ২০৮ রান করেও ৩ বল বাকি থাকতে ৭ উইকেটে হেরে যায়, তাহলে তো আরও নয়। তানজিদের গ্লাভস আর হেলমেট খুলে সমালোচকদের মুখ বন্ধ করতে বলা উদ্‌যাপনও তাই এখন উঠবে কাঠগড়ায়।",
+      "body": "<p>ওই ব্যাটসম্যানের দল ২০৮ রান করেও ৩ বল বাকি থাকতে ৭ উইকেটে হেরে যায়, তাহলে তো আরও নয়। তানজিদের গ্লাভস আর হেলমেট খুলে সমালোচকদের মুখ বন্ধ করতে বলা উদ্‌যাপনও তাই এখন উঠবে কাঠগড়ায়।</p>\n<p style=\"margin-top:20px;padding-top:14px;border-top:1px solid #e3e3e3;font-size:.94em;color:#444\">মূল খবর: <a href=\"https://www.prothomalo.com/sports/cricket/i23ztzbdqa\" rel=\"nofollow noopener\" target=\"_blank\" style=\"color:#c8102e;text-decoration:none;font-weight:600\">প্রথম আলো</a></p>",
+      "category": "জাতীয়",
+      "tags": [
+        "প্রথম আলো"
+      ],
+      "image": "images/news/rss3432f5586f4965-d0b6b34c87.jpg",
+      "og_image": "/images/news/rss3432f5586f4965-d0b6b34c87.jpg",
+      "editorial": false,
+      "imageCredit": "প্রথম আলো",
+      "imageSourceUrl": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-10%2F8wrj5w0v%2FIMG0319.JPG?rect=0%2C0%2C6000%2C3150&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2026-09-03%2F99dqhmx6%2Fog-banner-for-sports.png&overlay_position=bottom&overlay_width_pct=1",
+      "ogImageWidth": 1200,
+      "ogImageHeight": 630,
+      "author": "ডেস্ক",
+      "published_at": "2026-12-10T20:17:48.690Z",
+      "updated_at": "2026-12-10T20:46:08.762Z"
+    },
+    {
+      "id": "rssb3acc6471f7971",
+      "slug": "রাজধানীতে-২৪-ঘণ্টায়-কার্যক্রম-নিষিদ্ধ-আও",
+      "title": "রাজধানীতে ২৪ ঘণ্টায় কার্যক্রম নিষিদ্ধ আওয়ামী লীগের ৪৪ নেতা-কর্মী গ্রেপ্তার",
+      "summary": "গ্রেপ্তার ব্যক্তিদের মধ্যে আওয়ামী লীগের সাবেক যুগ্ম মহাসচিব জাহাঙ্গীর কবির নানকের ঘনিষ্ঠ সহযোগী, দলটির ওয়ার্ড পর্যায়ের নেতা এবং বৈষম্যবিরোধী আন্দোলন-সংক্রান্ত মামলার এজাহারভুক্ত আসামি রয়েছেন।",
+      "body": "<p>গ্রেপ্তার ব্যক্তিদের মধ্যে আওয়ামী লীগের সাবেক যুগ্ম মহাসচিব জাহাঙ্গীর কবির নানকের ঘনিষ্ঠ সহযোগী, দলটির ওয়ার্ড পর্যায়ের নেতা এবং বৈষম্যবিরোধী আন্দোলন-সংক্রান্ত মামলার এজাহারভুক্ত আসামি রয়েছেন।</p>\n<p style=\"margin-top:20px;padding-top:14px;border-top:1px solid #e3e3e3;font-size:.94em;color:#444\">মূল খবর: <a href=\"https://www.prothomalo.com/bangladesh/crime/2uve759a9r\" rel=\"nofollow noopener\" target=\"_blank\" style=\"color:#c8102e;text-decoration:none;font-weight:600\">প্রথম আলো</a></p>",
+      "category": "সারাদেশ",
+      "tags": [
+        "প্রথম আলো"
+      ],
+      "image": "img/%E0%A6%B0%E0%A6%BE%E0%A6%9C%E0%A6%A7%E0%A6%BE%E0%A6%A8%E0%A7%80%E0%A6%A4%E0%A7%87-%E0%A7%A8%E0%A7%AA-%E0%A6%98%E0%A6%A3%E0%A7%8D%E0%A6%9F%E0%A6%BE%E0%A7%9F-%E0%A6%95%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%AF%E0%A6%95%E0%A7%8D%E0%A6%B0%E0%A6%AE-%E0%A6%A8%E0%A6%BF%E0%A6%B7%E0%A6%BF%E0%A6%A6%E0%A7%8D%E0%A6%A7-%E0%A6%86%E0%A6%93.avif",
+      "og_image": "",
+      "editorial": false,
+      "imageCredit": "প্রথম আলো",
+      "imageSourceUrl": "",
+      "ogImageWidth": 0,
+      "ogImageHeight": 0,
+      "author": "ডেস্ক",
+      "published_at": "2026-12-10T20:17:48.617Z",
+      "updated_at": "2026-12-10T20:46:08.762Z"
+    },
+    {
+      "id": "rssac62af25a79e9e",
+      "slug": "আল্লাহ-আপনি-কি-ঠাট্টা-করছেন-সর্বশেষ-বেহে",
+      "title": "‘আল্লাহ, আপনি কি ঠাট্টা করছেন?’—সর্বশেষ বেহেশতি ব্যক্তির হৃদয়স্পর্শী কাহিনি",
+      "summary": "সে হামাগুড়ি দিয়ে দোজখ থেকে বের হয়ে আসবে। দোজখের আগুনে দগ্ধ হতে হতে তার শরীর এমনভাবে ঝলসে যাবে যে সোজা হয়ে হাঁটার শক্তিও হারিয়ে ফেলবে।",
+      "body": "<p>সে হামাগুড়ি দিয়ে দোজখ থেকে বের হয়ে আসবে। দোজখের আগুনে দগ্ধ হতে হতে তার শরীর এমনভাবে ঝলসে যাবে যে সোজা হয়ে হাঁটার শক্তিও হারিয়ে ফেলবে।</p>\n<p style=\"margin-top:20px;padding-top:14px;border-top:1px solid #e3e3e3;font-size:.94em;color:#444\">মূল খবর: <a href=\"https://www.prothomalo.com/religion/islam/dx4nd9dyk6\" rel=\"nofollow noopener\" target=\"_blank\" style=\"color:#c8102e;text-decoration:none;font-weight:600\">প্রথম আলো</a></p>",
+      "category": "জাতীয়",
+      "tags": [
+        "প্রথম আলো"
+      ],
+      "image": "images/news/rssac62af25a79e9e-046a54861d.jpg",
+      "og_image": "/images/news/rssac62af25a79e9e-046a54861d.jpg",
+      "editorial": false,
+      "imageCredit": "প্রথম আলো",
+      "imageSourceUrl": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-10%2F99e9sps5%2F2025-ramadan-celebration-1.jpg?rect=0%2C125%2C5376%2C2822&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2024-08-31%2F1m4oa2xi%2FBanner_7814X143.jpg&overlay_position=bottom&overlay_width_pct=1",
+      "ogImageWidth": 1200,
+      "ogImageHeight": 629,
+      "author": "ডেস্ক",
+      "published_at": "2026-12-10T20:17:48.590Z",
+      "updated_at": "2026-12-10T20:46:08.762Z"
+    },
+    {
+      "id": "rss1bccf4a9f61ea2",
+      "slug": "ঢাকা-জেলার-অফিসসমূহের-ঠিকানা-ও-টেলিফোন-ন",
+      "title": "ঢাকা জেলার অফিসসমূহের ঠিকানা ও টেলিফোন নাম্বার",
+      "summary": "&lt;a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTE5RSHB2YTNpU0hWOWxEM2tZd2hnOHhHUUg2bFFGYURaWDYwaTVHZVh6TERWeGlPbm0tM3ZEZFFabFptcTFQT1dtN2xwaUh5Mld2endXZjE1dS1FcFdOU3paOEdpbi1FbnVobXJTcFdEaU5PVEZHaUZ2UXEzbHp6UEk?oc=5\" target=\"_blank\"&gt;ঢাকা জেলার অফিসসমূহের ঠিকানা ও টেলিফোন নাম্বার&lt;",
+      "body": "<p>&amp;lt;a href=&quot;https://news.google.com/rss/articles/CBMif0FVX3lxTE5RSHB2YTNpU0hWOWxEM2tZd2hnOHhHUUg2bFFGYURaWDYwaTVHZVh6TERWeGlPbm0tM3ZEZFFabFptcTFQT1dtN2xwaUh5Mld2endXZjE1dS1FcFdOU3paOEdpbi1FbnVobXJTcFdEaU5PVEZHaUZ2UXEzbHp6UEk?oc=5&quot; target=&quot;_blank&quot;&amp;gt;ঢাকা জেলার অফিসসমূহের ঠিকানা ও টেলিফোন নাম্বার&amp;lt;/a&amp;gt;&amp;nbsp;&amp;nbsp;&amp;lt;font color=&quot;#6f6f6f&quot;&amp;gt;Bangladesh Election Commission&amp;lt;/font&amp;gt;</p>\n<p><a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTE5RSHB2YTNpU0hWOWxEM2tZd2hnOHhHUUg2bFFGYURaWDYwaTVHZVh6TERWeGlPbm0tM3ZEZFFabFptcTFQT1dtN2xwaUh5Mld2endXZjE1dS1FcFdOU3paOEdpbi1FbnVobXJTcFdEaU5PVEZHaUZ2UXEzbHp6UEk?oc=5\" rel=\"nofollow noopener\" target=\"_blank\">আনুষ্ঠানিক ঘোষণাটি দেখুন →</a></p>",
+      "category": "সারাদেশ",
+      "tags": [
+        "নির্বাচন কমিশন"
+      ],
+      "image": "images/national.jpg",
+      "og_image": "",
+      "editorial": false,
+      "imageCredit": "নির্বাচন কমিশন",
+      "imageSourceUrl": "",
+      "ogImageWidth": 0,
+      "ogImageHeight": 0,
+      "author": "ডেস্ক",
+      "published_at": "2026-12-10T20:17:48.082Z",
+      "updated_at": "2026-12-10T20:46:08.762Z"
+    },
+    {
+      "id": "rss5e2e64259d1c0d",
+      "slug": "সিরাজগঞ্জে-বেগম-রোকেয়া-দিবসে-৫-অদম্য-না",
+      "title": "সিরাজগঞ্জে বেগম রোকেয়া দিবসে ৫ ‘অদম্য নারী’কে সম্মাননা",
+      "summary": "&lt;a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0yWlJ6cU11Y2VzWVlFaFJnRkg0eThHYVdyZ0ttc212TmZ6TEhrNFB5UG1KRjE2RGEweDdDOXloRUlOcTl4TGtaeV9ia0JHSTBLMzBPRUlRT3A3Q19KSUVNcWtrR1VNbHM?oc=5\" target=\"_blank\"&gt;সিরাজগঞ্জে বেগম রোকেয়া দিবসে ৫ ‘অদম্য নারী’কে সম্মাননা&lt;/a&gt;&nbsp;&nbsp;&lt;f",
+      "body": "<p>&amp;lt;a href=&quot;https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0yWlJ6cU11Y2VzWVlFaFJnRkg0eThHYVdyZ0ttc212TmZ6TEhrNFB5UG1KRjE2RGEweDdDOXloRUlOcTl4TGtaeV9ia0JHSTBLMzBPRUlRT3A3Q19KSUVNcWtrR1VNbHM?oc=5&quot; target=&quot;_blank&quot;&amp;gt;সিরাজগঞ্জে বেগম রোকেয়া দিবসে ৫ ‘অদম্য নারী’কে সম্মাননা&amp;lt;/a&amp;gt;&amp;nbsp;&amp;nbsp;&amp;lt;font color=&quot;#6f6f6f&quot;&amp;gt;bdnews24.com&amp;lt;/font&amp;gt;</p>\n<p style=\"margin-top:20px;padding-top:14px;border-top:1px solid #e3e3e3;font-size:.94em;color:#444\">মূল খবর: <a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0yWlJ6cU11Y2VzWVlFaFJnRkg0eThHYVdyZ0ttc212TmZ6TEhrNFB5UG1KRjE2RGEweDdDOXloRUlOcTl4TGtaeV9ia0JHSTBLMzBPRUlRT3A3Q19KSUVNcWtrR1VNbHM?oc=5\" rel=\"nofollow noopener\" target=\"_blank\" style=\"color:#c8102e;text-decoration:none;font-weight:600\">বিডিনিউজ২৪</a></p>",
+      "category": "জাতীয়",
+      "tags": [
+        "বিডিনিউজ২৪"
+      ],
+      "image": "images/national.jpg",
+      "og_image": "",
+      "editorial": false,
+      "imageCredit": "বিডিনিউজ২৪",
+      "imageSourceUrl": "",
+      "ogImageWidth": 0,
+      "ogImageHeight": 0,
+      "author": "ডেস্ক",
+      "published_at": "2026-12-10T20:02:49.740Z",
+      "updated_at": "2026-12-10T20:46:08.762Z"
+    },
+    {
+      "id": "rssa30c7491dd29c4",
+      "slug": "চট্টগ্রামে-ইয়াবা-উদ্ধারের-মামলায়-২-জনে",
+      "title": "চট্টগ্রামে ইয়াবা উদ্ধারের মামলায় ২ জনের যাবজ্জীবন",
+      "summary": "&lt;a href=\"https://news.google.com/rss/articles/CBMiVEFVX3lxTE1zQ3JFdWYzb3c4Q1B0bC1rVXZwTVd5ak1UNnRVazFLaUNTY0x6SDZhbGRuNk1Bc2tRVzRUeVhUbU9uT0s3cHpJTmZEcWEyelpOOW50Sw?oc=5\" target=\"_blank\"&gt;চট্টগ্রামে ইয়াবা উদ্ধারের মামলায় ২ জনের যাবজ্জীবন&lt;/a&gt;&nbsp;&nbsp;&lt;font color=\"#6f6f6f\"&gt;bdnews",
+      "body": "<p>&amp;lt;a href=&quot;https://news.google.com/rss/articles/CBMiVEFVX3lxTE1zQ3JFdWYzb3c4Q1B0bC1rVXZwTVd5ak1UNnRVazFLaUNTY0x6SDZhbGRuNk1Bc2tRVzRUeVhUbU9uT0s3cHpJTmZEcWEyelpOOW50Sw?oc=5&quot; target=&quot;_blank&quot;&amp;gt;চট্টগ্রামে ইয়াবা উদ্ধারের মামলায় ২ জনের যাবজ্জীবন&amp;lt;/a&amp;gt;&amp;nbsp;&amp;nbsp;&amp;lt;font color=&quot;#6f6f6f&quot;&amp;gt;bdnews24.com&amp;lt;/font&amp;gt;</p>\n<p style=\"margin-top:20px;padding-top:14px;border-top:1px solid #e3e3e3;font-size:.94em;color:#444\">মূল খবর: <a href=\"https://news.google.com/rss/articles/CBMiVEFVX3lxTE1zQ3JFdWYzb3c4Q1B0bC1rVXZwTVd5ak1UNnRVazFLaUNTY0x6SDZhbGRuNk1Bc2tRVzRUeVhUbU9uT0s3cHpJTmZEcWEyelpOOW50Sw?oc=5\" rel=\"nofollow noopener\" target=\"_blank\" style=\"color:#c8102e;text-decoration:none;font-weight:600\">বিডিনিউজ২৪</a></p>",
+      "category": "জাতীয়",
+      "tags": [
+        "বিডিনিউজ২৪"
+      ],
+      "image": "images/national.jpg",
+      "og_image": "",
+      "editorial": false,
+      "imageCredit": "বিডিনিউজ২৪",
+      "imageSourceUrl": "",
+      "ogImageWidth": 0,
+      "ogImageHeight": 0,
+      "author": "ডেস্ক",
+      "published_at": "2026-12-10T20:02:49.735Z",
+      "updated_at": "2026-12-10T20:46:08.762Z"
+    },
+    {
+      "id": "rssdedfa5f1c1a527",
+      "slug": "অনূর্ধ্ব-১৭-বিশ্বকাপ-ফাইনালে-স্পেনের-সাম",
+      "title": "অনূর্ধ্ব-১৭ বিশ্বকাপ: ফাইনালে স্পেনের সামনে ইতালি",
+      "summary": "&lt;a href=\"https://news.google.com/rss/articles/CBMiV0FVX3lxTE93Sk1mMVN4Y190M0JhNkhGSHA1TTlPTDZvM052MHBNLW5wWjd5eXVyenZVMjhDbTlPSmxJd1N3NVU5cmNDOW1nVVh5STE1SEx0cHJ3T0wxRQ?oc=5\" target=\"_blank\"&gt;অনূর্ধ্ব-১৭ বিশ্বকাপ: ফাইনালে স্পেনের সামনে ইতালি&lt;/a&gt;&nbsp;&nbsp;&lt;font color=\"#6f6f6f\"&gt;bdne",
+      "body": "<p>&amp;lt;a href=&quot;https://news.google.com/rss/articles/CBMiV0FVX3lxTE93Sk1mMVN4Y190M0JhNkhGSHA1TTlPTDZvM052MHBNLW5wWjd5eXVyenZVMjhDbTlPSmxJd1N3NVU5cmNDOW1nVVh5STE1SEx0cHJ3T0wxRQ?oc=5&quot; target=&quot;_blank&quot;&amp;gt;অনূর্ধ্ব-১৭ বিশ্বকাপ: ফাইনালে স্পেনের সামনে ইতালি&amp;lt;/a&amp;gt;&amp;nbsp;&amp;nbsp;&amp;lt;font color=&quot;#6f6f6f&quot;&amp;gt;bdnews24.com&amp;lt;/font&amp;gt;</p>\n<p style=\"margin-top:20px;padding-top:14px;border-top:1px solid #e3e3e3;font-size:.94em;color:#444\">মূল খবর: <a href=\"https://news.google.com/rss/articles/CBMiV0FVX3lxTE93Sk1mMVN4Y190M0JhNkhGSHA1TTlPTDZvM052MHBNLW5wWjd5eXVyenZVMjhDbTlPSmxJd1N3NVU5cmNDOW1nVVh5STE1SEx0cHJ3T0wxRQ?oc=5\" rel=\"nofollow noopener\" target=\"_blank\" style=\"color:#c8102e;text-decoration:none;font-weight:600\">বিডিনিউজ২৪</a></p>",
+      "category": "খেলা",
+      "tags": [
+        "বিডিনিউজ২৪"
+      ],
+      "image": "images/sports.jpg",
+      "og_image": "",
+      "editorial": false,
+      "imageCredit": "বিডিনিউজ২৪",
+      "imageSourceUrl": "",
+      "ogImageWidth": 0,
+      "ogImageHeight": 0,
+      "author": "ডেস্ক",
+      "published_at": "2026-12-10T20:02:49.719Z",
+      "updated_at": "2026-12-10T20:46:08.762Z"
+    },
+    {
+      "id": "rss359e5179bbd6a4",
+      "slug": "ভারতে-কারাভোগ-শেষে-দেশে-ফিরলেন-ছয়-বাংলা",
+      "title": "ভারতে কারাভোগ শেষে দেশে ফিরলেন ছয় বাংলাদেশি",
+      "summary": "ভারতে দুই বছর কারাভোগের পর দেশে ফিরেছেন ছয় বাংলাদেশি নাগরিক। বৃহস্পতিবার (১০ ডিসেম্বর) রাত ৮টার দিকে পশ্চিমবঙ্গের উত্তর ২৪ পরগনা জেলার হরিদাসপুর ইমিগ্রেশন চেকপোস্ট দিয়ে তাদের বাংলাদেশে পাঠানো হয়। পরে বেনাপোল ইমিগ্রেশন পুলিশের কাছে তাদের হস্তান্তর করে ভারতীয় কর্তৃপক্ষ। ফেরত আসা ছয়জনের মধ্যে চারজন নার",
+      "body": "<p>ভারতে দুই বছর কারাভোগের পর দেশে ফিরেছেন ছয় বাংলাদেশি নাগরিক। বৃহস্পতিবার (১০ ডিসেম্বর) রাত ৮টার দিকে পশ্চিমবঙ্গের উত্তর ২৪ পরগনা জেলার হরিদাসপুর ইমিগ্রেশন চেকপোস্ট দিয়ে তাদের বাংলাদেশে পাঠানো হয়। পরে বেনাপোল ইমিগ্রেশন পুলিশের কাছে তাদের হস্তান্তর করে ভারতীয় কর্তৃপক্ষ। ফেরত আসা ছয়জনের মধ্যে চারজন নারায়ণগঞ্জের বাসিন্দা। তারা হলেন পশ্চিম দেওভোগ এলাকার দেলোয়ার হোসেনের ছেলে আল ইসলাম, বড় দেওভোগ... বিস্তারিত</p>\n<p style=\"margin-top:20px;padding-top:14px;border-top:1px solid #e3e3e3;font-size:.94em;color:#444\">মূল খবর: <a href=\"https://www.ittefaq.com.bd/825674/%E0%A6%AD%E0%A6%BE%E0%A6%B0%E0%A6%A4%E0%A7%87-%E0%A6%95%E0%A6%BE%E0%A6%B0%E0%A6%BE%E0%A6%AD%E0%A7%8B%E0%A6%97-%E0%A6%B6%E0%A7%87%E0%A6%B7%E0%A7%87-%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A7%87-%E0%A6%AB%E0%A6%BF%E0%A6%B0%E0%A6%B2%E0%A7%87%E0%A6%A8-%E0%A6%9B%E0%A6%AF%E0%A6%BC-%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A6%BF\" rel=\"nofollow noopener\" target=\"_blank\" style=\"color:#c8102e;text-decoration:none;font-weight:600\">ইত্তেফাক</a></p>",
+      "category": "সারাদেশ",
+      "tags": [
+        "ইত্তেফাক"
+      ],
+      "image": "img/%E0%A6%AD%E0%A6%BE%E0%A6%B0%E0%A6%A4%E0%A7%87-%E0%A6%95%E0%A6%BE%E0%A6%B0%E0%A6%BE%E0%A6%AD%E0%A7%8B%E0%A6%97-%E0%A6%B6%E0%A7%87%E0%A6%B7%E0%A7%87-%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A7%87-%E0%A6%AB%E0%A6%BF%E0%A6%B0%E0%A6%B2%E0%A7%87%E0%A6%A8-%E0%A6%9B%E0%A6%AF%E0%A6%BC-%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE.webp",
+      "og_image": "",
+      "editorial": false,
+      "imageCredit": "ইত্তেফাক",
+      "imageSourceUrl": "",
+      "ogImageWidth": 0,
+      "ogImageHeight": 0,
+      "author": "ডেস্ক",
+      "published_at": "2026-12-10T20:02:49.665Z",
+      "updated_at": "2026-12-10T20:46:08.762Z"
+    },
+    {
+      "id": "rss063a64d9fa6496",
+      "slug": "টি-টোয়েন্টি-একাদশে-চমক-ব্যর্থতার-বৃত্ত-ভ",
+      "title": "টি-টোয়েন্টি একাদশে চমক: ব্যর্থতার বৃত্ত ভাঙার লক্ষ্যে বাংলাদেশ",
+      "summary": "খুব বাজে কাটছে টাইগারদের দক্ষিণ আফ্রিকা সফরটা। টেস্টের পর ওয়ানডে সিরিজেও ভরাডু্বি। দুই সংস্করণেই হোয়াইটওয়াশ হয়েছে টাইগাররা। দুঃস্বপ্নের মতো দক্ষিণ আফ্রিকা সফরটা...",
+      "body": "<p>খুব বাজে কাটছে টাইগারদের দক্ষিণ আফ্রিকা সফরটা। টেস্টের পর ওয়ানডে সিরিজেও ভরাডু্বি। দুই সংস্করণেই হোয়াইটওয়াশ হয়েছে টাইগাররা। দুঃস্বপ্নের মতো দক্ষিণ আফ্রিকা সফরটা...</p>\n<p style=\"margin-top:20px;padding-top:14px;border-top:1px solid #e3e3e3;font-size:.94em;color:#444\">মূল খবর: <a href=\"https://daily-bangladesh.com/sports/544733\" rel=\"nofollow noopener\" target=\"_blank\" style=\"color:#c8102e;text-decoration:none;font-weight:600\">ডেইলি বাংলাদেশ</a></p>",
+      "category": "খেলা",
+      "tags": [
+        "ডেইলি বাংলাদেশ"
+      ],
+      "image": "img/%E0%A6%9F%E0%A6%BF-%E0%A6%9F%E0%A7%8B%E0%A7%9F%E0%A7%87%E0%A6%A8%E0%A7%8D%E0%A6%9F%E0%A6%BF-%E0%A6%8F%E0%A6%95%E0%A6%BE%E0%A6%A6%E0%A6%B6%E0%A7%87-%E0%A6%9A%E0%A6%AE%E0%A6%95-%E0%A6%AC%E0%A7%8D%E0%A6%AF%E0%A6%B0%E0%A7%8D%E0%A6%A5%E0%A6%A4%E0%A6%BE%E0%A6%B0-%E0%A6%AC%E0%A7%83%E0%A6%A4%E0%A7%8D%E0%A6%A4-%E0%A6%AD.jpg",
+      "og_image": "",
+      "editorial": false,
+      "imageCredit": "ডেইলি বাংলাদেশ",
+      "imageSourceUrl": "",
+      "ogImageWidth": 0,
+      "ogImageHeight": 0,
+      "author": "ডেস্ক",
+      "published_at": "2026-12-10T19:47:54.688Z",
+      "updated_at": "2026-12-10T20:46:08.762Z"
+    },
+    {
+      "id": "rssa5ad650e53ae79",
+      "slug": "ঢাকা-থেকে-সরাসরি-কক্সবাজার-ট্রেন-চালাতে",
+      "title": "ঢাকা থেকে সরাসরি কক্সবাজার ট্রেন চালাতে বড় উদ্যোগ",
+      "summary": "&lt;a href=\"https://news.google.com/rss/articles/CBMiU0FVX3lxTE1QbktJREpjZnYwM25mVU1UVnNXODhhcW53MUN2eHZRTWhIcUVOdlQ5YVIzYXNpcllzWW1ZbG9xOXMzUlB4S2NERU9ZeDdPdVpNcEVn?oc=5\" target=\"_blank\"&gt;ঢাকা থেকে সরাসরি কক্সবাজার ট্রেন চালাতে বড় উদ্যোগ&lt;/a&gt;&nbsp;&nbsp;&lt;font color=\"#6f6f6f\"&gt;Jugantor&",
+      "body": "<p>&amp;lt;a href=&quot;https://news.google.com/rss/articles/CBMiU0FVX3lxTE1QbktJREpjZnYwM25mVU1UVnNXODhhcW53MUN2eHZRTWhIcUVOdlQ5YVIzYXNpcllzWW1ZbG9xOXMzUlB4S2NERU9ZeDdPdVpNcEVn?oc=5&quot; target=&quot;_blank&quot;&amp;gt;ঢাকা থেকে সরাসরি কক্সবাজার ট্রেন চালাতে বড় উদ্যোগ&amp;lt;/a&amp;gt;&amp;nbsp;&amp;nbsp;&amp;lt;font color=&quot;#6f6f6f&quot;&amp;gt;Jugantor&amp;lt;/font&amp;gt;</p>\n<p style=\"margin-top:20px;padding-top:14px;border-top:1px solid #e3e3e3;font-size:.94em;color:#444\">মূল খবর: <a href=\"https://news.google.com/rss/articles/CBMiU0FVX3lxTE1QbktJREpjZnYwM25mVU1UVnNXODhhcW53MUN2eHZRTWhIcUVOdlQ5YVIzYXNpcllzWW1ZbG9xOXMzUlB4S2NERU9ZeDdPdVpNcEVn?oc=5\" rel=\"nofollow noopener\" target=\"_blank\" style=\"color:#c8102e;text-decoration:none;font-weight:600\">যুগান্তর</a></p>",
+      "category": "অর্থনীতি",
+      "tags": [
+        "যুগান্তর"
+      ],
+      "image": "images/economy.jpg",
+      "og_image": "",
+      "editorial": false,
+      "imageCredit": "যুগান্তর",
+      "imageSourceUrl": "",
+      "ogImageWidth": 0,
+      "ogImageHeight": 0,
+      "author": "ডেস্ক",
+      "published_at": "2026-12-10T19:47:53.990Z",
+      "updated_at": "2026-12-10T20:46:08.762Z"
+    },
+    {
+      "id": "rss2d2ee90f72e9da",
+      "slug": "কৃষি-ও-খাদ্য-নিরাপত্তায়-সমন্বিত-উদ্যোগে",
+      "title": "কৃষি ও খাদ্য নিরাপত্তায় সমন্বিত উদ্যোগের গুরুত্ব সংশ্লিষ্টদের",
+      "summary": "&lt;a href=\"https://news.google.com/rss/articles/CBMiU0FVX3lxTE0zbk5Qd2FENWJCVmpfci1rMzBZUjRlQkdWZkk4ZnlCajN1bDExRkhDdnhYa3NiWWJjQkRZclVhWVZXaFVsM3NUTThRZ2dNMnRLdWk0?oc=5\" target=\"_blank\"&gt;কৃষি ও খাদ্য নিরাপত্তায় সমন্বিত উদ্যোগের গুরুত্ব সংশ্লিষ্টদের&lt;/a&gt;&nbsp;&nbsp;&lt;font color=\"#6f6f6f\"&",
+      "body": "<p>&amp;lt;a href=&quot;https://news.google.com/rss/articles/CBMiU0FVX3lxTE0zbk5Qd2FENWJCVmpfci1rMzBZUjRlQkdWZkk4ZnlCajN1bDExRkhDdnhYa3NiWWJjQkRZclVhWVZXaFVsM3NUTThRZ2dNMnRLdWk0?oc=5&quot; target=&quot;_blank&quot;&amp;gt;কৃষি ও খাদ্য নিরাপত্তায় সমন্বিত উদ্যোগের গুরুত্ব সংশ্লিষ্টদের&amp;lt;/a&amp;gt;&amp;nbsp;&amp;nbsp;&amp;lt;font color=&quot;#6f6f6f&quot;&amp;gt;Jugantor&amp;lt;/font&amp;gt;</p>\n<p style=\"margin-top:20px;padding-top:14px;border-top:1px solid #e3e3e3;font-size:.94em;color:#444\">মূল খবর: <a href=\"https://news.google.com/rss/articles/CBMiU0FVX3lxTE0zbk5Qd2FENWJCVmpfci1rMzBZUjRlQkdWZkk4ZnlCajN1bDExRkhDdnhYa3NiWWJjQkRZclVhWVZXaFVsM3NUTThRZ2dNMnRLdWk0?oc=5\" rel=\"nofollow noopener\" target=\"_blank\" style=\"color:#c8102e;text-decoration:none;font-weight:600\">যুগান্তর</a></p>",
+      "category": "জাতীয়",
+      "tags": [
+        "যুগান্তর"
+      ],
+      "image": "images/national.jpg",
+      "og_image": "",
+      "editorial": false,
+      "imageCredit": "যুগান্তর",
+      "imageSourceUrl": "",
+      "ogImageWidth": 0,
+      "ogImageHeight": 0,
+      "author": "ডেস্ক",
+      "published_at": "2026-12-10T19:47:53.907Z",
+      "updated_at": "2026-12-10T20:46:08.762Z"
+    },
+    {
+      "id": "rss47c7884bb8117b",
+      "slug": "পশ্চিম-খুলশীতে-ইকুইটি-প্রপার্টির-৫৭তম-আব",
+      "title": "পশ্চিম খুলশীতে ইকুইটি প্রপার্টির ৫৭তম আবাসিক প্রকল্প হস্তান্তর",
+      "summary": "&lt;a href=\"https://news.google.com/rss/articles/CBMiXEFVX3lxTE5jSlFPTXhYOU10d3JQVUdydTVFcE8zbk1MOVV2SDVNZUJXOGNqaW1yOGN2NkEwdHlNLTZOaEFvWlBYbDhyQmZzaXBPSk9MMmVuekthck9Ld05SSS1U?oc=5\" target=\"_blank\"&gt;পশ্চিম খুলশীতে ইকুইটি প্রপার্টির ৫৭তম আবাসিক প্রকল্প হস্তান্তর&lt;/a&gt;&nbsp;&nbsp;&lt;font colo",
+      "body": "<p>&amp;lt;a href=&quot;https://news.google.com/rss/articles/CBMiXEFVX3lxTE5jSlFPTXhYOU10d3JQVUdydTVFcE8zbk1MOVV2SDVNZUJXOGNqaW1yOGN2NkEwdHlNLTZOaEFvWlBYbDhyQmZzaXBPSk9MMmVuekthck9Ld05SSS1U?oc=5&quot; target=&quot;_blank&quot;&amp;gt;পশ্চিম খুলশীতে ইকুইটি প্রপার্টির ৫৭তম আবাসিক প্রকল্প হস্তান্তর&amp;lt;/a&amp;gt;&amp;nbsp;&amp;nbsp;&amp;lt;font color=&quot;#6f6f6f&quot;&amp;gt;bdnews24.com&amp;lt;/font&amp;gt;</p>\n<p style=\"margin-top:20px;padding-top:14px;border-top:1px solid #e3e3e3;font-size:.94em;color:#444\">মূল খবর: <a href=\"https://news.google.com/rss/articles/CBMiXEFVX3lxTE5jSlFPTXhYOU10d3JQVUdydTVFcE8zbk1MOVV2SDVNZUJXOGNqaW1yOGN2NkEwdHlNLTZOaEFvWlBYbDhyQmZzaXBPSk9MMmVuekthck9Ld05SSS1U?oc=5\" rel=\"nofollow noopener\" target=\"_blank\" style=\"color:#c8102e;text-decoration:none;font-weight:600\">বিডিনিউজ২৪</a></p>",
+      "category": "জাতীয়",
+      "tags": [
+        "বিডিনিউজ২৪"
+      ],
+      "image": "images/national.jpg",
+      "og_image": "",
+      "editorial": false,
+      "imageCredit": "বিডিনিউজ২৪",
+      "imageSourceUrl": "",
+      "ogImageWidth": 0,
+      "ogImageHeight": 0,
+      "author": "ডেস্ক",
+      "published_at": "2026-12-10T19:33:02.200Z",
+      "updated_at": "2026-12-10T20:46:08.762Z"
+    },
+    {
+      "id": "rss5140afe13f0fe8",
+      "slug": "৩-ম্যাচই-নিষিদ্ধ-থাকছেন-কিমিখ",
+      "title": "৩ ম্যাচই নিষিদ্ধ থাকছেন কিমিখ",
+      "summary": "&lt;a href=\"https://news.google.com/rss/articles/CBMiV0FVX3lxTE81ekJqbU9nWi1ULThRMEZMYUJHNXplWGZCaDByVEt5d0Y5YXNHaGdEa2ozT294ZlRTWWJmOWF4dlhUZGZhTWUxb0JZWGdnOERScHNBQlhTZw?oc=5\" target=\"_blank\"&gt;৩ ম্যাচই নিষিদ্ধ থাকছেন কিমিখ&lt;/a&gt;&nbsp;&nbsp;&lt;font color=\"#6f6f6f\"&gt;bdnews24.com&lt;/font&gt",
+      "body": "<p>&amp;lt;a href=&quot;https://news.google.com/rss/articles/CBMiV0FVX3lxTE81ekJqbU9nWi1ULThRMEZMYUJHNXplWGZCaDByVEt5d0Y5YXNHaGdEa2ozT294ZlRTWWJmOWF4dlhUZGZhTWUxb0JZWGdnOERScHNBQlhTZw?oc=5&quot; target=&quot;_blank&quot;&amp;gt;৩ ম্যাচই নিষিদ্ধ থাকছেন কিমিখ&amp;lt;/a&amp;gt;&amp;nbsp;&amp;nbsp;&amp;lt;font color=&quot;#6f6f6f&quot;&amp;gt;bdnews24.com&amp;lt;/font&amp;gt;</p>\n<p style=\"margin-top:20px;padding-top:14px;border-top:1px solid #e3e3e3;font-size:.94em;color:#444\">মূল খবর: <a href=\"https://news.google.com/rss/articles/CBMiV0FVX3lxTE81ekJqbU9nWi1ULThRMEZMYUJHNXplWGZCaDByVEt5d0Y5YXNHaGdEa2ozT294ZlRTWWJmOWF4dlhUZGZhTWUxb0JZWGdnOERScHNBQlhTZw?oc=5\" rel=\"nofollow noopener\" target=\"_blank\" style=\"color:#c8102e;text-decoration:none;font-weight:600\">বিডিনিউজ২৪</a></p>",
+      "category": "খেলা",
+      "tags": [
+        "বিডিনিউজ২৪"
+      ],
+      "image": "images/sports.jpg",
+      "og_image": "",
+      "editorial": false,
+      "imageCredit": "বিডিনিউজ২৪",
+      "imageSourceUrl": "",
+      "ogImageWidth": 0,
+      "ogImageHeight": 0,
+      "author": "ডেস্ক",
+      "published_at": "2026-12-10T19:33:02.106Z",
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rssfeb9d5a93981cb",
@@ -80,7 +374,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-10T19:17:51.697Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rssfd3318ce561ff7",
@@ -101,7 +395,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-10T19:03:05.892Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rss4350f7e96cbe14",
@@ -122,7 +416,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-10T19:03:05.890Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rss17d1eef2d19964",
@@ -143,7 +437,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-10T19:02:53.699Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rss322ba79a821cac",
@@ -164,7 +458,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-10T19:02:52.202Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rssa55ff762301daa",
@@ -185,7 +479,28 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-10T19:02:51.227Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
+    },
+    {
+      "id": "rss4a67a118892df8",
+      "slug": "উইকেট-পেয়েও-পেল-না-বাংলাদেশ",
+      "title": "উইকেট পেয়েও পেল না বাংলাদেশ",
+      "summary": "কিম্বার্লির ডায়মন্ড ওভালে আজ দক্ষিণ আফ্রিকা–বাংলাদেশ প্রথম টি–টুয়েন্টির লাইভ বিবরণী ও বিশ্লেষণ জানতে চোখ রাখুন এখানে।",
+      "body": "<p>কিম্বার্লির ডায়মন্ড ওভালে আজ দক্ষিণ আফ্রিকা–বাংলাদেশ প্রথম টি–টুয়েন্টির লাইভ বিবরণী ও বিশ্লেষণ জানতে চোখ রাখুন এখানে।</p>\n<p style=\"margin-top:20px;padding-top:14px;border-top:1px solid #e3e3e3;font-size:.94em;color:#444\">মূল খবর: <a href=\"https://www.prothomalo.com/sports/cricket/brxlzih69m\" rel=\"nofollow noopener\" target=\"_blank\" style=\"color:#c8102e;text-decoration:none;font-weight:600\">প্রথম আলো</a></p>",
+      "category": "জাতীয়",
+      "tags": [
+        "প্রথম আলো"
+      ],
+      "image": "img/%E0%A6%89%E0%A6%87%E0%A6%95%E0%A7%87%E0%A6%9F-%E0%A6%AA%E0%A7%87%E0%A7%9F%E0%A7%87%E0%A6%93-%E0%A6%AA%E0%A7%87%E0%A6%B2-%E0%A6%A8%E0%A6%BE-%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6.avif",
+      "og_image": "",
+      "editorial": false,
+      "imageCredit": "প্রথম আলো",
+      "imageSourceUrl": "",
+      "ogImageWidth": 0,
+      "ogImageHeight": 0,
+      "author": "ডেস্ক",
+      "published_at": "2026-12-10T19:02:51.201Z",
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rss3c5fad4fe60ac5",
@@ -206,7 +521,7 @@
       "ogImageHeight": 450,
       "author": "ডেস্ক",
       "published_at": "2026-12-10T18:47:50.553Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rss5c83e9fa54be60",
@@ -227,7 +542,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-10T18:47:50.550Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rss0fa4271294bc85",
@@ -248,7 +563,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-10T18:47:50.545Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rssc326052df80791",
@@ -269,7 +584,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-10T18:32:52.540Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rssc5422983a635d4",
@@ -290,7 +605,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-10T18:32:52.533Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rssbc2da9e9b90576",
@@ -311,7 +626,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-10T18:32:52.436Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rss9b49252cba1075",
@@ -332,7 +647,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-10T18:17:54.106Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rsscbabb56a0dfc4b",
@@ -353,7 +668,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-10T18:17:51.395Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rsseb481f35044ba7",
@@ -374,7 +689,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-10T18:02:51.616Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rss449d66d8c05a1d",
@@ -395,7 +710,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-10T18:02:51.511Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rssfc47b4799048fc",
@@ -416,7 +731,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-10T18:02:51.506Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rss10faf9b8a6bb1c",
@@ -437,7 +752,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-10T18:02:51.207Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rss78c6c5624a1690",
@@ -458,7 +773,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-10T17:32:54.965Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rssdbb66c242a313d",
@@ -479,7 +794,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-10T17:32:54.961Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rssbe7f42fe32130b",
@@ -500,7 +815,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-10T17:32:52.815Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rss8eb26c0c5f847d",
@@ -521,7 +836,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-10T17:32:52.796Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rssd1ec9f0e2f9a24",
@@ -542,7 +857,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-10T17:32:52.722Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rssdc00b5782f5efc",
@@ -563,7 +878,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-10T17:32:52.711Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rss2525cfecb8a69d",
@@ -584,7 +899,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-10T17:17:52.515Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rss5022cd35f6e498",
@@ -605,7 +920,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-10T17:17:52.512Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rss001d04f0f31b0c",
@@ -626,7 +941,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-10T17:17:52.502Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rss8d15a9ea726b46",
@@ -647,7 +962,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-10T17:02:53.188Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rss92c89c49f787e8",
@@ -668,7 +983,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-10T17:02:52.713Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rss1a7d2705d8d3ac",
@@ -689,7 +1004,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-10T16:47:55.496Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rss8f5d62f1815b3c",
@@ -710,7 +1025,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-10T16:33:01.604Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rss74a6f9363ae03c",
@@ -731,7 +1046,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-10T16:33:01.603Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rssdea2a84a824deb",
@@ -743,7 +1058,7 @@
       "tags": [
         "বাংলাদেশ জার্নাল"
       ],
-      "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-10/yzbhvnh5/WhatsApp-Image-2026-12-10-at-8.56.24-PM.jpeg",
+      "image": "images/politics.jpg",
       "og_image": "",
       "editorial": false,
       "imageCredit": "বাংলাদেশ জার্নাল",
@@ -752,7 +1067,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-10T16:33:01.603Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rss45aaad684b9bf6",
@@ -773,7 +1088,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-10T16:33:01.509Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rss43684cdba05a8e",
@@ -794,7 +1109,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-10T16:33:01.506Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rssa61c6f8ceb3cbc",
@@ -815,7 +1130,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-10T16:33:01.506Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rss8b96f3f5281336",
@@ -836,7 +1151,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-10T16:17:57.499Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rssef36a71f0a06c6",
@@ -857,7 +1172,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-10T15:47:55.995Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rss166892fea3ff11",
@@ -878,7 +1193,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-10T15:47:55.889Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rss47d4da07d1c688",
@@ -899,7 +1214,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-10T15:47:55.709Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rss54e55996165ddc",
@@ -920,7 +1235,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-10T15:47:55.598Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rssbb5fbde453bbbe",
@@ -941,7 +1256,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-10T15:47:52.912Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rss47942f08b87983",
@@ -962,7 +1277,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-10T15:47:51.096Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rss724312ea60f5b0",
@@ -983,7 +1298,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-10T15:33:13.405Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rssed9bd34ab08254",
@@ -1004,7 +1319,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-10T15:33:13.395Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rss74a99b39de975f",
@@ -1025,7 +1340,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-10T15:32:57.088Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rss5c5e8b62dbae86",
@@ -1046,7 +1361,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-10T15:32:56.899Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rssc50aad41a7af73",
@@ -1067,7 +1382,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-10T15:18:00.608Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rss86b0b84bd6dba3",
@@ -1088,7 +1403,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-10T15:02:32.270Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rsse5ff29faa56c5d",
@@ -1109,7 +1424,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-10T15:02:32.247Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rss34bca9204f51f4",
@@ -1130,7 +1445,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-10T15:02:32.243Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rssb272f3889bc1a6",
@@ -1151,7 +1466,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-10T15:02:32.169Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rssbdf0c6e67357b7",
@@ -1172,7 +1487,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-10T15:02:32.167Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rssa48580acb45ff2",
@@ -1193,7 +1508,7 @@
       "ogImageHeight": 630,
       "author": "ডেস্ক",
       "published_at": "2026-12-10T15:02:32.162Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rss1c620a6c0735ac",
@@ -1214,7 +1529,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-10T14:47:32.160Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rss5f81bd1bed8dcc",
@@ -1235,7 +1550,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-10T14:47:32.146Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rss6d23e2b44a905b",
@@ -1256,7 +1571,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-10T14:47:32.144Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rss675b22e3435a40",
@@ -1277,7 +1592,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-10T14:32:37.346Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rss8944770a6b83e5",
@@ -1298,7 +1613,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-10T14:32:37.330Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rssf9ea49737ea4a3",
@@ -1319,7 +1634,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-10T14:32:33.991Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rss3a93ff4839266d",
@@ -1340,7 +1655,7 @@
       "ogImageHeight": 450,
       "author": "ডেস্ক",
       "published_at": "2026-12-10T14:02:42.188Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rss88f2becdf14bd9",
@@ -1361,7 +1676,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-10T14:02:42.101Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rssfce65f5d32bca8",
@@ -1382,7 +1697,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-10T14:02:41.794Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rsscf5a49823af371",
@@ -1403,7 +1718,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-10T13:47:35.391Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rssb8f99eb9fa1077",
@@ -1424,7 +1739,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-10T13:47:35.388Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rssdd7df0ec30cade",
@@ -1445,7 +1760,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-10T13:47:32.141Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rss63e3effaacc839",
@@ -1466,7 +1781,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-10T13:47:32.123Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rssc6319f4a5964ff",
@@ -1487,7 +1802,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-10T13:47:31.924Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rss3c272dfcaa7468",
@@ -1508,7 +1823,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-10T13:47:31.915Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rss13151c72b2042b",
@@ -1529,7 +1844,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-10T13:32:43.406Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rss4ab6fb9d03e68c",
@@ -1550,7 +1865,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-10T13:32:43.406Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rss32b8040e324e04",
@@ -1571,7 +1886,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-10T13:32:43.402Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rss7a3a7c75358648",
@@ -1592,7 +1907,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-10T13:17:32.723Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rssc6449e7296790d",
@@ -1613,7 +1928,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-10T13:02:31.240Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rss42995f0d7c1dde",
@@ -1634,7 +1949,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-10T13:02:31.232Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rss9eb40a744ce579",
@@ -1655,7 +1970,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-10T13:02:31.183Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rss97a842c2a4810d",
@@ -1676,7 +1991,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-10T13:02:31.180Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rss031be95a4a69cb",
@@ -1697,7 +2012,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-10T13:02:31.177Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rssdeca7b9d408979",
@@ -1718,7 +2033,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-10T12:47:35.723Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rss66ff08e2bd15ef",
@@ -1739,7 +2054,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-10T12:32:47.197Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rss06d6b9fb393ec7",
@@ -1760,7 +2075,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-10T12:32:47.117Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rssf6a14e0ffb978c",
@@ -1781,7 +2096,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-10T12:32:47.023Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rss46eb2929545547",
@@ -1802,7 +2117,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-10T12:32:46.800Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rss3864490cc14a49",
@@ -1823,7 +2138,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-10T12:32:46.214Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rssf29835dd489c80",
@@ -1844,7 +2159,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-10T12:17:32.963Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rssddbf84258a8022",
@@ -1865,7 +2180,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-10T12:17:32.961Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rsscdf9174f29dc5b",
@@ -1886,7 +2201,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-10T12:17:32.959Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rssa565a89b785f2c",
@@ -1907,7 +2222,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-10T12:02:37.394Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rss88b8ca79ca01fe",
@@ -1928,7 +2243,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-10T12:02:37.230Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rss7dde6c43e99828",
@@ -1949,7 +2264,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-10T12:02:37.225Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rss9c4769e4c053dc",
@@ -1970,7 +2285,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-10T11:47:32.903Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rssc1510577f14f39",
@@ -1991,7 +2306,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-10T11:47:32.889Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rss7ce021d2d8c1a2",
@@ -2012,7 +2327,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-10T11:47:32.878Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rss5620e96a0f9806",
@@ -2033,7 +2348,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-10T11:32:30.904Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rss5fca7c6c65c68c",
@@ -2054,7 +2369,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-10T11:32:30.901Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rss8a2865605c7393",
@@ -2075,7 +2390,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-10T11:32:30.897Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rss903c5d6cf8d4da",
@@ -2096,7 +2411,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-10T11:17:41.606Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rssc8680261587bb8",
@@ -2117,7 +2432,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-10T11:17:40.790Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rss5e6088dc4b1389",
@@ -2138,7 +2453,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-10T11:17:40.718Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rssfea4f5f799bf63",
@@ -2159,7 +2474,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-10T11:02:32.390Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rss5dd3688d8569ca",
@@ -2180,7 +2495,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-10T11:02:32.311Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rss2cfb51bc3da460",
@@ -2201,7 +2516,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-10T11:02:32.310Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rssfdd45a532e2316",
@@ -2222,7 +2537,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-10T10:32:31.220Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rss3dc81de47e466d",
@@ -2243,7 +2558,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-10T10:32:31.124Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rss6cbb2bec14cea0",
@@ -2264,7 +2579,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-10T10:32:31.121Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rss3331800e7074a3",
@@ -2285,7 +2600,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-10T10:32:31.117Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rss6ab4f8870caee3",
@@ -2306,7 +2621,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-10T10:32:31.113Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rsse9d464f12b4ff3",
@@ -2327,7 +2642,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-10T10:32:31.038Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rssc09feae5c3d95a",
@@ -2348,7 +2663,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-10T10:17:38.557Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rssbcdd3a761ef9bd",
@@ -2369,7 +2684,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-10T10:17:38.554Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rss058181aec0a9ad",
@@ -2390,7 +2705,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-10T10:17:38.541Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rss2ff5b2be6dfbc9",
@@ -2411,7 +2726,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-10T10:02:36.161Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rss93523fb73dab52",
@@ -2432,7 +2747,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-10T10:02:36.156Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rsscff5542896f45e",
@@ -2453,7 +2768,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-10T10:02:36.152Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rssb09e82e3d2496f",
@@ -2474,7 +2789,7 @@
       "ogImageHeight": 424,
       "author": "ডেস্ক",
       "published_at": "2026-12-10T09:32:35.915Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rssfc31b3457e2820",
@@ -2495,7 +2810,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-10T09:32:35.913Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rss0bd89391316e1d",
@@ -2516,7 +2831,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-10T09:32:35.911Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rssa0ef17203a087d",
@@ -2537,7 +2852,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-10T09:32:35.907Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rss7d714069646fd3",
@@ -2558,7 +2873,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-10T09:32:35.823Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rss077c681acd484e",
@@ -2579,7 +2894,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-10T09:32:35.814Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rss7158a726dcfc71",
@@ -2600,7 +2915,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-10T09:17:31.913Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rss82de6c240de3b3",
@@ -2621,7 +2936,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-10T09:17:31.875Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rss419ea816b6766e",
@@ -2642,7 +2957,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-10T09:17:31.695Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rss1aed43399ef49a",
@@ -2663,7 +2978,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-10T09:02:39.736Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rss3147899a586ff1",
@@ -2684,7 +2999,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-10T09:02:39.724Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rssa3e64be6dcfc8b",
@@ -2705,7 +3020,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-10T09:02:39.684Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rss64b9929012089d",
@@ -2726,7 +3041,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-10T08:47:38.703Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rssa52f0e35e198b2",
@@ -2747,7 +3062,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-10T08:47:38.697Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rssa2d9e0269b414d",
@@ -2768,7 +3083,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-10T08:47:38.621Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rss9c424e047c913a",
@@ -2789,7 +3104,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-10T08:32:36.213Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rss1e53b3587d62e3",
@@ -2810,7 +3125,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-10T08:32:36.008Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rss1a5bd463bef1aa",
@@ -2831,7 +3146,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-10T08:32:35.916Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rss8a1e826f6448a3",
@@ -2852,7 +3167,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-10T08:17:34.363Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rssf07094f3ff4bb8",
@@ -2873,7 +3188,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-10T08:17:34.359Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rss5bfbddd1ac670a",
@@ -2894,7 +3209,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-10T08:17:34.355Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rssef5ddef04793e2",
@@ -2915,7 +3230,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-10T08:02:35.404Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rss949bf7f09489fa",
@@ -2936,7 +3251,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-10T08:02:35.395Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rss1f3df79cf5dfb2",
@@ -2957,7 +3272,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-10T08:02:35.208Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rss93968373ba5d8b",
@@ -2978,7 +3293,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-10T07:47:39.163Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rss796329dd5e81b0",
@@ -2999,7 +3314,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-10T07:47:39.120Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rss16cae7ed742533",
@@ -3020,7 +3335,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-10T07:47:39.117Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rssa484c9e039a9a9",
@@ -3041,7 +3356,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-10T07:32:31.903Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rsseb65d7882a2cc2",
@@ -3062,7 +3377,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-10T07:32:31.899Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rss5e84a888293f5f",
@@ -3083,7 +3398,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-10T07:32:31.896Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rss577b3ec53c712c",
@@ -3104,7 +3419,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-10T07:16:58.186Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rss4c06e9b1398f83",
@@ -3125,7 +3440,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-10T07:16:57.370Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rssab135cec0c9fca",
@@ -3146,7 +3461,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-10T07:14:16.511Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rss02dc65965499a1",
@@ -3167,7 +3482,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-10T07:14:16.508Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rssefa653655694c4",
@@ -3188,7 +3503,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-10T07:14:16.506Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rss80a0e072f1c4cd",
@@ -3209,7 +3524,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-10T07:14:16.493Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rss1576e8d7a06a4d",
@@ -3230,7 +3545,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-10T06:43:22.470Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rssbc148d9edd02d6",
@@ -3251,7 +3566,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-10T06:43:22.469Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rss9ee7a4f7aaf4aa",
@@ -3272,7 +3587,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-10T06:43:22.468Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rss725de032aee0b1",
@@ -3293,7 +3608,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-10T06:43:22.468Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rssbba368242a99ea",
@@ -3314,7 +3629,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-10T06:43:22.467Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rssd6e934d019c73e",
@@ -3335,7 +3650,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-10T06:43:22.466Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rssdb39911e7b4ad1",
@@ -3356,7 +3671,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-10T06:13:19.066Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rss7676f883149636",
@@ -3377,7 +3692,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-10T06:13:19.061Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rssa88204743b5709",
@@ -3398,7 +3713,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-10T06:13:19.039Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rssd2bfc5b9c6fa9f",
@@ -3419,7 +3734,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-10T05:58:31.314Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rss311b692d7caef0",
@@ -3440,7 +3755,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-10T05:58:31.309Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rssee5709873cffa4",
@@ -3461,7 +3776,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-10T05:58:31.304Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rsse1f353a160d7d8",
@@ -3482,7 +3797,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-10T05:58:30.717Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rss27d1a5981686e4",
@@ -3503,7 +3818,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-10T05:58:30.714Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rss98585fc4e701af",
@@ -3524,7 +3839,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-10T05:58:30.701Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rssda04f9cda1b761",
@@ -3545,7 +3860,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-10T05:43:19.066Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rss02f1add0294f21",
@@ -3566,7 +3881,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-10T05:43:19.064Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rss826239e09f71d3",
@@ -3587,7 +3902,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-10T05:43:19.049Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rss2f2bcdc52f5902",
@@ -3608,7 +3923,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-10T05:28:28.031Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rss30759852f1bdf9",
@@ -3629,7 +3944,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-10T05:28:28.026Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rssc8d771b77d4e89",
@@ -3650,7 +3965,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-10T05:28:28.015Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rss9750bbc37599cd",
@@ -3671,7 +3986,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-10T05:13:34.595Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rss8b70a6cc56e120",
@@ -3692,7 +4007,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-10T05:13:31.013Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rss2237de7ee92cb2",
@@ -3713,7 +4028,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-10T05:13:30.987Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rssba9e132e40d59d",
@@ -3734,7 +4049,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-10T04:58:26.109Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rss4c48b325c45017",
@@ -3755,7 +4070,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-10T04:58:25.900Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rss6c097880162db1",
@@ -3776,7 +4091,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-10T04:58:25.594Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rss2e940381cfebf5",
@@ -3797,7 +4112,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-10T04:43:18.828Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rss03a77ad61f9c8c",
@@ -3818,7 +4133,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-10T04:43:18.803Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rss4bab8938893a14",
@@ -3839,7 +4154,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-10T04:43:18.764Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rss416b4259ee4751",
@@ -3860,7 +4175,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-10T04:28:22.240Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rss523ae332e7d16c",
@@ -3881,7 +4196,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-10T04:28:22.232Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rss79895fab476384",
@@ -3902,7 +4217,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-10T04:28:22.229Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rssa916dfb5407e6b",
@@ -3923,7 +4238,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-10T04:13:20.266Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rss55081ee9c23c46",
@@ -3944,7 +4259,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-10T04:13:20.262Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rssecfca8e727fc67",
@@ -3965,7 +4280,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-10T04:13:20.259Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rss61a2e076786fa7",
@@ -3986,7 +4301,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-10T03:58:32.715Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rss56464aa9e0fd63",
@@ -4007,7 +4322,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-10T03:58:32.708Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rsse3c1fa5d08486a",
@@ -4028,7 +4343,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-10T03:58:32.702Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rssc7f5a16a518cf6",
@@ -4049,7 +4364,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-10T03:43:21.377Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rssc84216a517d456",
@@ -4070,7 +4385,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-10T03:43:21.375Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rssc7536f53dd9050",
@@ -4091,7 +4406,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-10T03:43:21.369Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rssc2ef089178acf7",
@@ -4112,7 +4427,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-10T03:28:19.817Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rssd20a8d21d127f5",
@@ -4133,7 +4448,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-10T03:13:19.497Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rss0ef212a6b364d6",
@@ -4154,7 +4469,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-10T02:43:20.900Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rss773fff53c51f62",
@@ -4175,7 +4490,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-10T02:43:20.803Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rss3499abc07f1e45",
@@ -4196,7 +4511,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-10T02:43:20.605Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rss0abc5cb78725af",
@@ -4217,7 +4532,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-10T02:43:20.590Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rss0ac19e3b0033fd",
@@ -4238,7 +4553,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-10T02:43:20.589Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rssc26640e9f8504e",
@@ -4259,7 +4574,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-10T02:43:20.511Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rss043c33c4c3ef1d",
@@ -4280,7 +4595,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-10T02:43:20.506Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rss9c5d0609ce98b4",
@@ -4301,7 +4616,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-10T02:43:20.503Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rss193a8621239cf5",
@@ -4322,7 +4637,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-10T02:43:20.413Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rssb4b63d3220e5d7",
@@ -4343,7 +4658,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-10T02:43:20.396Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rss4a58af75488dd5",
@@ -4364,7 +4679,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-10T02:28:19.613Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rsse95e71ba5cc9e9",
@@ -4385,7 +4700,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-10T02:28:19.302Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rss3dd9ba959e2f71",
@@ -4406,7 +4721,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-10T02:13:22.421Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rss9ea22dafd287c9",
@@ -4427,7 +4742,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-10T01:58:17.105Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rss7e12bf7024711f",
@@ -4448,7 +4763,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-10T01:58:16.833Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rssbac94cf6d92271",
@@ -4469,7 +4784,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-10T01:43:17.697Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rss88e4206db32711",
@@ -4490,7 +4805,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-10T01:43:17.666Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rss597da94643b927",
@@ -4511,7 +4826,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-10T01:43:15.141Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rss86fc780f2d9492",
@@ -4532,7 +4847,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-10T01:43:15.130Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rssecf051dd0d8739",
@@ -4553,7 +4868,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-10T01:43:15.126Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rss351f495932c442",
@@ -4574,7 +4889,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-10T01:43:15.119Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rss8038c509cfb866",
@@ -4595,7 +4910,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-10T01:43:15.112Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rss73e1c6a2ac0b00",
@@ -4616,7 +4931,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-10T01:28:18.901Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rss346584611e9b26",
@@ -4637,7 +4952,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-10T01:28:18.890Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rss0f3f0e2d3663ed",
@@ -4658,7 +4973,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-10T01:28:18.849Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rss6919003bef6b7b",
@@ -4679,7 +4994,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-10T01:13:19.522Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rss022fd1a8cecf98",
@@ -4700,7 +5015,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-10T00:58:17.596Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rss920e686d48f0d6",
@@ -4721,7 +5036,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-10T00:58:16.212Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rss2127e403b7a24c",
@@ -4742,7 +5057,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-10T00:43:15.101Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rss9b35a211c6f4d8",
@@ -4763,7 +5078,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-10T00:43:15.030Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rss279e749966a232",
@@ -4784,7 +5099,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-10T00:28:15.058Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rss9ef9c3067dd545",
@@ -4805,7 +5120,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-09T23:58:29.694Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rssf8febc237ef7c3",
@@ -4826,7 +5141,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-09T23:58:29.603Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rss4ee8c18fe4aa8a",
@@ -4847,7 +5162,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-09T23:43:15.806Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rssad433fb9bfe702",
@@ -4868,7 +5183,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-09T23:28:17.295Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rss58796e15aecbde",
@@ -4889,7 +5204,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-09T23:28:17.279Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rssfebd13dbc93cd8",
@@ -4910,7 +5225,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-09T23:28:17.212Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rss2773c34a80ccb4",
@@ -4931,7 +5246,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-09T23:28:17.165Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rssc4ea85b3286621",
@@ -4952,7 +5267,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-09T23:13:20.392Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rss2a18c8f97f8a99",
@@ -4973,7 +5288,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-09T23:13:17.109Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rssaba4a70bb852a8",
@@ -4994,7 +5309,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-09T23:13:17.105Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rssdb0fbdd743115c",
@@ -5015,7 +5330,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-09T23:13:16.713Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rssf7dbdfa5522df7",
@@ -5036,7 +5351,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-09T22:58:16.121Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rss02c11f0f86d137",
@@ -5057,7 +5372,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-09T22:58:15.710Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rss046d2a92819270",
@@ -5078,7 +5393,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-09T22:58:15.702Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rssebe461f52879d9",
@@ -5099,7 +5414,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-09T22:58:15.621Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rssae24f87bddf032",
@@ -5120,7 +5435,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-09T22:58:15.592Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rss52ea7f904c1979",
@@ -5141,7 +5456,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-09T22:43:26.194Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rsse4f68243902a4c",
@@ -5162,7 +5477,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-09T22:43:20.796Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rssc7dc9c8116e457",
@@ -5183,7 +5498,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-09T22:43:20.702Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rss20f1314ee2a3e2",
@@ -5204,7 +5519,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-09T22:43:20.605Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rss8781f17003cad2",
@@ -5225,7 +5540,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-09T22:43:20.506Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rss74be400c802eb3",
@@ -5246,7 +5561,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-09T22:43:20.409Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rssfc355e034f4829",
@@ -5267,7 +5582,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-09T22:43:19.398Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rss4d2e68d03b5563",
@@ -5288,7 +5603,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-09T22:43:18.998Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rss94a3a9e6f72b89",
@@ -5309,7 +5624,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-09T22:43:18.801Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rss43a968e5a0d587",
@@ -5330,7 +5645,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-09T22:28:17.942Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rss9f933581fb8601",
@@ -5351,7 +5666,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-09T22:28:17.940Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rsse76aef583e3d74",
@@ -5372,7 +5687,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-09T22:28:17.929Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rss4432be3d6793ba",
@@ -5393,7 +5708,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-09T22:28:17.926Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rssd4c2e6da2b83f1",
@@ -5414,7 +5729,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-09T22:28:17.924Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rss2c83aed26ff37c",
@@ -5435,7 +5750,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-09T22:13:15.441Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rss1d2903d8b571ae",
@@ -5456,7 +5771,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-09T22:13:15.335Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rssb586a597f26fef",
@@ -5477,7 +5792,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-09T22:13:15.245Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rsscb939fed0d49d8",
@@ -5498,7 +5813,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-09T21:58:25.307Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rss4129d633b66243",
@@ -5519,7 +5834,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-09T21:43:17.696Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rssbf326848df782c",
@@ -5540,7 +5855,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-09T21:43:17.510Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rssab3b7386fc69ff",
@@ -5561,7 +5876,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-09T21:28:17.241Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rssba3e4f2da8c675",
@@ -5582,7 +5897,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-09T21:28:17.130Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rss446f1c1ad5f901",
@@ -5603,7 +5918,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-09T21:28:17.124Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rss9b3ba5c651300e",
@@ -5624,7 +5939,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-09T21:28:17.099Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rss4c55cc369f1e93",
@@ -5645,7 +5960,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-09T20:58:20.200Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rss234218c585bdc2",
@@ -5666,7 +5981,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-09T20:43:18.193Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rss50c6a559fe516d",
@@ -5687,7 +6002,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-09T20:43:17.807Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rssc2c79580ba6aba",
@@ -5708,7 +6023,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-09T20:43:17.703Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rss99be88a3076142",
@@ -5729,7 +6044,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-09T20:28:15.155Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rsscdfaf2b02a5749",
@@ -5750,7 +6065,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-09T20:28:15.038Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rss9524850a646ed7",
@@ -5771,7 +6086,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-09T20:13:20.839Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rss30637d0cfa6d73",
@@ -5792,7 +6107,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-09T20:13:20.677Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rssa8b16602414224",
@@ -5813,7 +6128,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-09T20:13:20.672Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rssfdbf09b17e8558",
@@ -5834,7 +6149,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-09T20:13:20.650Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rss9f50bb27d9d12a",
@@ -5855,7 +6170,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-09T19:43:18.054Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rsse025d11fce3998",
@@ -5876,7 +6191,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-09T19:28:16.448Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rss07fb4e9a61b935",
@@ -5897,7 +6212,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-09T19:28:16.341Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rssa3713976a9e581",
@@ -5918,7 +6233,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-09T19:28:16.339Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rssa293a2532ab827",
@@ -5939,7 +6254,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-09T19:28:16.335Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rssd150ddbb8ad12c",
@@ -5960,7 +6275,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-09T19:28:16.329Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rss2d4d8f2d3de100",
@@ -5981,7 +6296,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-09T19:28:16.308Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rss3f062bf8fcc8ce",
@@ -6002,7 +6317,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-09T18:58:32.895Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rss26dab8cff9c770",
@@ -6023,7 +6338,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-09T18:58:24.603Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rssc8c61719aa87eb",
@@ -6044,7 +6359,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-09T18:58:24.593Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rssdfef485cba0208",
@@ -6065,7 +6380,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-09T18:58:24.505Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rssce35ca5bf2274f",
@@ -6086,7 +6401,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-09T18:58:23.188Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rsscb3c0eabb852c6",
@@ -6107,7 +6422,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-09T18:58:22.991Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rss9e8dedd8f80df3",
@@ -6128,7 +6443,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-09T18:58:21.804Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rss39f61f9c5a2935",
@@ -6149,7 +6464,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-09T18:43:26.414Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rsseb3a74fd92376a",
@@ -6170,7 +6485,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-09T18:43:26.411Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rsscecd2048219768",
@@ -6191,7 +6506,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-09T18:43:26.407Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rssd78f9109b03a1c",
@@ -6212,7 +6527,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-09T18:43:26.215Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rss64157d70997822",
@@ -6233,7 +6548,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-09T18:43:18.131Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rss8df805ce693bda",
@@ -6254,7 +6569,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-09T18:43:18.105Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rsscd9bf109c26f81",
@@ -6275,7 +6590,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-09T18:28:21.031Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rssd0bde38f975a52",
@@ -6296,7 +6611,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-09T18:28:20.880Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rssa5896cfd02e4f2",
@@ -6317,7 +6632,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-09T18:28:20.873Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rss23f9185879eb70",
@@ -6338,7 +6653,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-09T18:28:20.870Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rss6502b32263fb3f",
@@ -6359,7 +6674,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-09T18:28:20.866Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rss5e748151a9919c",
@@ -6380,7 +6695,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-09T18:28:20.846Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rss429c298a217cfa",
@@ -6401,7 +6716,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-09T18:13:20.519Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rssea492d02676927",
@@ -6422,7 +6737,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-09T18:13:20.513Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rssda4ca912992821",
@@ -6443,7 +6758,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-09T18:13:20.413Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rssc0595913a6f909",
@@ -6464,7 +6779,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-09T18:13:20.411Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rss46c73eb9ccc17d",
@@ -6485,7 +6800,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-09T18:13:20.408Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rss1514b72529122f",
@@ -6506,7 +6821,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-09T17:43:17.799Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rss8e49674bbfc509",
@@ -6527,7 +6842,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-09T17:43:17.791Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rssca960baa2227d5",
@@ -6548,7 +6863,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-09T17:43:17.714Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rss9411d0c4f3b8c8",
@@ -6569,7 +6884,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-09T17:43:17.450Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rss970602c7aab934",
@@ -6590,7 +6905,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-09T17:43:17.418Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rss5d53817be16714",
@@ -6611,7 +6926,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-09T17:13:17.246Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rss44aa33db145b6d",
@@ -6632,7 +6947,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-09T17:13:17.096Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rssf0d3147c9aee82",
@@ -6653,7 +6968,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-09T17:13:17.088Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rssd641589a4ffc9c",
@@ -6674,7 +6989,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-09T17:13:17.027Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rssaa275877e5fd5d",
@@ -6695,7 +7010,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-09T17:13:17.022Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rssadb6747507fee1",
@@ -6716,7 +7031,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-09T17:13:16.805Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rss603191356caa24",
@@ -6737,7 +7052,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-09T17:13:16.794Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rss27e2a0136940cb",
@@ -6758,7 +7073,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-09T16:58:28.594Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rss2f1ae67ac67454",
@@ -6779,7 +7094,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-09T16:43:18.478Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rss5f468d0fc8fb26",
@@ -6800,7 +7115,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-09T16:43:18.474Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rssa6f140ce304edc",
@@ -6821,7 +7136,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-09T16:43:18.389Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rsse470122d3f6d32",
@@ -6842,7 +7157,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-09T16:43:18.380Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rss283c97aa83b3b3",
@@ -6863,7 +7178,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-09T16:43:18.377Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rss8936c8bb3c1ed9",
@@ -6884,7 +7199,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-09T16:28:26.193Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rss037a2c0b746a58",
@@ -6905,7 +7220,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-09T16:28:26.191Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rss018c94861465bf",
@@ -6926,7 +7241,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-09T16:28:26.121Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rss73fd3a13df67d6",
@@ -6947,7 +7262,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-09T15:58:19.840Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rss654a2041e3fb66",
@@ -6968,7 +7283,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-09T15:58:19.829Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rss5411f01416974b",
@@ -6989,7 +7304,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-09T15:58:19.827Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rss96d8e459e4db68",
@@ -7010,7 +7325,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-09T15:58:19.804Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rssdbc5590e5aba78",
@@ -7031,7 +7346,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-09T15:58:19.776Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rssf94da746a29d85",
@@ -7052,7 +7367,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-09T15:58:19.768Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rss98318eb8340d1a",
@@ -7073,7 +7388,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-09T15:43:18.135Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rss2687aa0f9216c8",
@@ -7094,7 +7409,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-09T15:43:18.101Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rsscfef8a03c4fa5f",
@@ -7115,7 +7430,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-09T15:43:18.070Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rss44b4f9527cfe31",
@@ -7136,7 +7451,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-09T15:28:32.547Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rss508c2407d1eaa8",
@@ -7157,7 +7472,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-09T15:28:32.539Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rss9331dadb10ea08",
@@ -7178,7 +7493,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-09T15:28:32.527Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rss57e57f4aa0e9da",
@@ -7199,7 +7514,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-09T15:13:26.237Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rss8f77da2b845845",
@@ -7220,7 +7535,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-09T15:13:26.197Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rss1695bd36f1f6e5",
@@ -7241,7 +7556,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-09T15:13:26.194Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rss0dca0fef9f04d7",
@@ -7262,7 +7577,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-09T14:58:22.423Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rssd2b3c0574202a2",
@@ -7283,7 +7598,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-09T14:58:22.013Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rss03bafda4c546bc",
@@ -7304,7 +7619,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-09T14:58:20.408Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rss63a80f75dfba20",
@@ -7325,7 +7640,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-09T14:43:33.791Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rss45236f390b402f",
@@ -7346,7 +7661,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-09T14:43:33.789Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rss41df2e81747be9",
@@ -7367,7 +7682,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-09T14:43:33.737Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rssd66dd44203549d",
@@ -7388,7 +7703,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-09T14:28:33.415Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rss04ec0ca9832603",
@@ -7409,7 +7724,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-09T14:28:33.308Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rsse168700c0a7384",
@@ -7430,7 +7745,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-09T14:28:33.017Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rssddcdb3bb97058e",
@@ -7451,7 +7766,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-09T14:13:44.811Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rssf46786bf356b50",
@@ -7472,7 +7787,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-09T14:13:44.789Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rsscb75c5ee1775aa",
@@ -7493,7 +7808,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-09T14:13:44.718Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rss64667d28f92177",
@@ -7514,7 +7829,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-09T13:58:17.902Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rss34a9c0aa11457b",
@@ -7535,7 +7850,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-09T13:58:17.900Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rssc04606fa0eab70",
@@ -7556,7 +7871,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-09T13:58:17.897Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rssdfbbbe6534979e",
@@ -7577,7 +7892,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-09T13:43:22.906Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rss70a4fb4ea90899",
@@ -7598,7 +7913,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-09T13:43:22.805Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rss9d06a936e3d20e",
@@ -7619,7 +7934,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-09T13:28:20.815Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rss4b2fd4eba60867",
@@ -7640,7 +7955,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-09T13:28:20.812Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rss5af9d50df61601",
@@ -7661,7 +7976,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-09T13:28:20.802Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rss4be32cedf3da77",
@@ -7682,7 +7997,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-09T13:28:20.757Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rss0a388594b77189",
@@ -7703,7 +8018,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-09T12:57:11.854Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rss8f61959b4351c9",
@@ -7724,7 +8039,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-09T12:57:11.852Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rss4aea12be3b7ff9",
@@ -7745,7 +8060,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-09T12:57:11.850Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rssbf461b1d4b3979",
@@ -7766,7 +8081,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-09T12:57:11.848Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rssb232fbc7720116",
@@ -7787,7 +8102,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-09T12:57:11.843Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rss7f489af07fca83",
@@ -7808,7 +8123,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-09T12:57:11.840Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rss0f8c71fc74f5da",
@@ -7829,7 +8144,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-09T12:42:07.819Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rssee8d14fd93dc70",
@@ -7850,7 +8165,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-09T12:42:07.815Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rss7e017108ebeea0",
@@ -7871,7 +8186,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-09T12:42:07.809Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rss87ee7b7a4a6126",
@@ -7892,7 +8207,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-09T12:27:08.238Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rss9dd82e9ed4ee23",
@@ -7913,7 +8228,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-09T12:27:08.236Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rssa3cd9ab5ef533d",
@@ -7934,7 +8249,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-09T12:27:08.134Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rss77ead11b61257a",
@@ -7955,7 +8270,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-09T12:12:10.500Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rssfbb9a662c0f035",
@@ -7976,7 +8291,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-09T12:12:09.617Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rss8b8c4885c337c6",
@@ -7997,7 +8312,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-09T12:12:09.515Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rss2c4ea756afac93",
@@ -8018,7 +8333,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-09T11:57:10.202Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rssfe0573ee3fa19c",
@@ -8039,7 +8354,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-09T11:57:10.195Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rss287a115f7066a9",
@@ -8060,7 +8375,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-09T11:57:10.112Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rssea7619ad1b5661",
@@ -8081,7 +8396,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-09T11:42:10.250Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rss3d4277b14682cd",
@@ -8102,7 +8417,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-09T11:42:10.247Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rssa64c5bc58a6881",
@@ -8123,7 +8438,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-09T11:42:10.243Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rss6cbc063e904360",
@@ -8144,7 +8459,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-09T11:27:16.826Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rss44231067cc1b1f",
@@ -8165,7 +8480,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-09T11:27:16.816Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rss02291e737cda9c",
@@ -8186,7 +8501,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-09T11:27:16.814Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rss97604b697452de",
@@ -8207,7 +8522,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-09T11:12:23.096Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rss382395e96028d6",
@@ -8228,7 +8543,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-09T11:12:23.091Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rssa5da4b92385b44",
@@ -8249,7 +8564,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-09T11:12:23.010Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rssb2f52e2b58f3fb",
@@ -8270,7 +8585,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-09T10:57:09.853Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rss4f131d2cc927ce",
@@ -8291,7 +8606,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-09T10:57:09.851Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rss0c6f9e806d30ea",
@@ -8312,7 +8627,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-09T10:57:09.847Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rssd7412cc52dd8c7",
@@ -8333,7 +8648,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-09T10:42:21.208Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rss8d4de122c87cd1",
@@ -8354,7 +8669,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-09T10:42:21.190Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rssea429a438baf71",
@@ -8375,7 +8690,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-09T10:42:21.106Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rss04b0877f98bf5c",
@@ -8396,7 +8711,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-09T10:27:07.168Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rss756f6a036bf4c3",
@@ -8417,7 +8732,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-09T10:27:07.165Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rss906f776442a82f",
@@ -8438,7 +8753,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-09T10:27:07.163Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rss4fc91b2b009ec6",
@@ -8459,7 +8774,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-09T09:42:14.306Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rss6cc03df3218fb2",
@@ -8480,7 +8795,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-09T09:42:14.302Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rss31efd158783007",
@@ -8501,7 +8816,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-09T09:42:14.300Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rss5461993c870682",
@@ -8522,7 +8837,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-09T09:42:14.296Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rssa1de55f287f3bd",
@@ -8543,7 +8858,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-09T09:42:14.293Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rss767a4a101966bf",
@@ -8564,7 +8879,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-09T09:42:14.209Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rss472ee0eb2fbad2",
@@ -8585,7 +8900,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-09T09:42:14.201Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rss3b66a60d785195",
@@ -8606,7 +8921,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-09T09:42:14.110Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rss10967e5ce23312",
@@ -8627,7 +8942,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-09T09:42:10.405Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rss00493c1f3f6c7e",
@@ -8648,7 +8963,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-09T09:27:32.990Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rsse36879d1402a73",
@@ -8669,7 +8984,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-09T09:27:32.387Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rssa651d1044a3191",
@@ -8690,7 +9005,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-09T09:27:32.323Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rssfef63da45cbebe",
@@ -8711,7 +9026,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-09T09:12:17.134Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rssa60d3af821518b",
@@ -8732,7 +9047,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-09T09:12:17.089Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rss8c2c69fa8c78e0",
@@ -8753,7 +9068,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-09T09:12:17.045Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rss5f1f475ff88fbd",
@@ -8774,7 +9089,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-09T08:57:14.093Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rssbbe0b190af803e",
@@ -8795,7 +9110,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-09T08:57:14.088Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rssa5f20de2d4a9e9",
@@ -8816,7 +9131,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-09T08:57:13.911Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rss0062ffe4870646",
@@ -8837,7 +9152,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-09T08:42:08.214Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rss44e705381b9eb0",
@@ -8858,7 +9173,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-09T08:42:07.997Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rss276bfadf09ba7c",
@@ -8879,7 +9194,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-09T08:42:07.988Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rss9c0a046a4c4b93",
@@ -8900,7 +9215,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-09T08:27:08.124Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rssb0a9199f97a9f2",
@@ -8921,7 +9236,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-09T08:27:08.104Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rssc5c1ebb306a490",
@@ -8942,7 +9257,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-09T08:27:08.085Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rss54793fb3ac6c98",
@@ -8963,7 +9278,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-09T08:12:08.790Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rssc1917438623313",
@@ -8984,7 +9299,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-09T07:57:05.082Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rss50eeb1b04a56fa",
@@ -9005,7 +9320,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-09T07:57:05.080Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rssaeeb7cc8d003f4",
@@ -9026,7 +9341,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-09T07:57:05.078Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rss6ac615da8ed7ff",
@@ -9047,7 +9362,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-09T07:57:05.074Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rssb0c784456d8a2d",
@@ -9068,7 +9383,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-09T07:57:05.067Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rss4070c82b8f5ca2",
@@ -9089,7 +9404,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-09T07:42:29.797Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rssca5544c311e359",
@@ -9110,7 +9425,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-09T07:42:29.795Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rssd23e4aab3dd644",
@@ -9131,7 +9446,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-09T07:42:29.711Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rsse4450e1b1c935e",
@@ -9152,7 +9467,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-09T07:22:04.996Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rssb60ecd60d8434f",
@@ -9173,7 +9488,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-09T07:22:01.291Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rss0e870ecfdd7c71",
@@ -9194,7 +9509,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-09T07:07:20.006Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rssc129903cb370ed",
@@ -9215,7 +9530,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-09T07:07:19.993Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rss5c2bda48d1f8a3",
@@ -9236,7 +9551,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-09T07:06:59.306Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rssd3188715b8f5f4",
@@ -9257,7 +9572,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-09T07:06:59.290Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rssdc052b0f8f9d95",
@@ -9278,7 +9593,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-09T07:06:59.207Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rss7f4e10d73cee43",
@@ -9299,7 +9614,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-09T07:06:59.192Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rss6e2a506c2af8e4",
@@ -9320,7 +9635,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-09T07:06:59.100Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rssd45d9e94677655",
@@ -9341,7 +9656,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-09T06:52:42.889Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rssd204fe07512029",
@@ -9362,7 +9677,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-09T06:51:58.300Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rss256210452945bd",
@@ -9383,7 +9698,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-09T06:37:25.108Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rssfec19070060433",
@@ -9404,7 +9719,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-09T06:37:25.020Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rssc3464a9c1151e4",
@@ -9425,7 +9740,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-09T06:37:24.989Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rssd79e676deaf11d",
@@ -9446,7 +9761,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-09T06:37:24.801Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rss000a5cbebca18f",
@@ -9467,7 +9782,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-09T05:44:57.847Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rssfd3d39a4690639",
@@ -9488,7 +9803,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-09T05:44:57.845Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rssde3a78ac82c8e6",
@@ -9509,7 +9824,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-09T05:44:57.841Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rssc2a76d4510a463",
@@ -9530,7 +9845,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-09T05:44:57.839Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rss30b636b5d68d40",
@@ -9551,7 +9866,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-09T05:44:57.836Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rss734447a31b26ef",
@@ -9572,7 +9887,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-09T05:44:57.834Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rss1823cae878d5cd",
@@ -9593,7 +9908,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-09T05:44:57.831Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rssa4fc4ee2b11b2a",
@@ -9614,7 +9929,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-09T05:44:57.811Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rss15ffc985a227b0",
@@ -9635,7 +9950,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-09T05:44:57.796Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rss427f876e1f94dc",
@@ -9656,7 +9971,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-09T05:44:57.793Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rssd3642d60adb281",
@@ -9677,7 +9992,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-09T05:44:57.789Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rssc27f5618a6f1f3",
@@ -9698,7 +10013,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-09T05:44:57.750Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rssd44ae37dcb53bc",
@@ -9719,7 +10034,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-09T05:15:00.396Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rss815c382ccc506d",
@@ -9740,7 +10055,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-09T05:15:00.393Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rss7da555289d737d",
@@ -9761,7 +10076,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-09T05:15:00.343Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rssda2cecaaa1f880",
@@ -9782,7 +10097,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-09T05:15:00.114Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rss9ef887f1d83013",
@@ -9803,7 +10118,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-09T04:45:03.490Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rss18f38a5a54e486",
@@ -9824,7 +10139,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-09T04:45:03.488Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rss0a49f7bb8a65cc",
@@ -9845,7 +10160,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-09T04:45:03.421Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rss133f9079973168",
@@ -9866,7 +10181,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-09T04:30:09.115Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rssf95262078d4efd",
@@ -9887,7 +10202,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-09T04:30:02.018Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rss9a66ed98da3c00",
@@ -9908,7 +10223,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-09T04:30:01.000Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rssdd405811ad15f6",
@@ -9929,7 +10244,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-09T04:15:13.021Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rss6f4bdd53f2be61",
@@ -9950,7 +10265,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-09T04:15:13.014Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rss6b7fd30d452da4",
@@ -9971,7 +10286,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-09T04:15:12.967Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rss2b3620d26eea90",
@@ -9992,7 +10307,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-09T04:15:12.964Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rss8e31be43b154a4",
@@ -10013,7 +10328,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-09T04:15:12.962Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rss75667f9d7ebbf9",
@@ -10034,7 +10349,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-09T04:15:12.959Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rss249fba55d02eb2",
@@ -10055,7 +10370,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-09T04:15:12.957Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rss440b76e92f98ce",
@@ -10076,7 +10391,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-09T04:15:12.951Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rssb763888ab07c7e",
@@ -10097,7 +10412,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-09T03:59:56.040Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rssefec3b52f9b7a6",
@@ -10118,7 +10433,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-09T03:59:56.038Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rss2cb3a41922b852",
@@ -10139,7 +10454,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-09T03:59:56.036Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rss2f85e459843bf9",
@@ -10160,7 +10475,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-09T03:45:02.337Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rssb7ec2a3da0bf17",
@@ -10181,7 +10496,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-09T03:45:02.333Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     },
     {
       "id": "rss3bb2449fce1aa3",
@@ -10202,322 +10517,7 @@
       "ogImageHeight": 0,
       "author": "ডেস্ক",
       "published_at": "2026-12-09T03:30:02.348Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
-    },
-    {
-      "id": "rss6142bdea336523",
-      "slug": "ইবির-তত্ত্বাবধানে-চালু-হচ্ছে-ইন্টারন্যা",
-      "title": "ইবির তত্ত্বাবধানে চালু হচ্ছে ইন্টারন্যাশনাল ল্যাঙ্গুয়েজ সেন্টার",
-      "summary": "&lt;a href=\"https://news.google.com/rss/articles/CBMiWkFVX3lxTE94RHlnZDVseFNLV2Z4OWN1X0x1NUFKN2txbXVrcGZmUkF0Ym5BVXhob2hkUGEwdE11cndXUnFJZDRrLTE4QU8tb3czeV95djdoeXM2Sl96MEZQdw?oc=5\" target=\"_blank\"&gt;ইবির তত্ত্বাবধানে চালু হচ্ছে ইন্টারন্যাশনাল ল্যাঙ্গুয়েজ সেন্টার&lt;/a&gt;&nbsp;&nbsp;&lt;font colo",
-      "body": "<p>&amp;lt;a href=&quot;https://news.google.com/rss/articles/CBMiWkFVX3lxTE94RHlnZDVseFNLV2Z4OWN1X0x1NUFKN2txbXVrcGZmUkF0Ym5BVXhob2hkUGEwdE11cndXUnFJZDRrLTE4QU8tb3czeV95djdoeXM2Sl96MEZQdw?oc=5&quot; target=&quot;_blank&quot;&amp;gt;ইবির তত্ত্বাবধানে চালু হচ্ছে ইন্টারন্যাশনাল ল্যাঙ্গুয়েজ সেন্টার&amp;lt;/a&amp;gt;&amp;nbsp;&amp;nbsp;&amp;lt;font colo</p>\n<!--BNE-ED--><div class=\"bne-editorial\" style=\"margin:22px 0;padding:14px 16px;border-left:4px solid #c8102e;background:#faf7f7;border-radius:0 6px 6px 0\"><div style=\"font-weight:700;color:#c8102e;margin-bottom:6px;font-size:.95em\">বাংলা নিউজ এডিশন — সম্পাদকীয় বিশ্লেষণ</div><p style=\"margin:0\">আন্তর্জাতিক ভাষা কেন্দ্রটি চালু হলে সাধারণ শিক্ষার্থী ও চাকরিপ্রার্থীদের ভাষাগত দক্ষতা বৃদ্ধির পাশাপাশি বিশ্ববাজারে টিকে থাকার সুযোগ তৈরি হবে। উচ্চশিক্ষার গুণগত মানোন্নয়নে এমন উদ্যোগ দেশীয় শিক্ষার্থীদের কর্মসংস্থানের পথকে আরও প্রশস্ত করবে।</p></div><!--/BNE-ED-->\n<p style=\"margin-top:20px;padding-top:14px;border-top:1px solid #e3e3e3;font-size:.94em;color:#444\">মূল খবর: <a href=\"https://news.google.com/rss/articles/CBMiWkFVX3lxTE94RHlnZDVseFNLV2Z4OWN1X0x1NUFKN2txbXVrcGZmUkF0Ym5BVXhob2hkUGEwdE11cndXUnFJZDRrLTE4QU8tb3czeV95djdoeXM2Sl96MEZQdw?oc=5\" rel=\"nofollow noopener\" target=\"_blank\" style=\"color:#c8102e;text-decoration:none;font-weight:600\">ডেইলি বাংলাদেশ</a></p>",
-      "category": "জাতীয়",
-      "tags": [
-        "ডেইলি বাংলাদেশ"
-      ],
-      "image": "img/rss6142bdea336523-1200x630.jpg",
-      "og_image": "",
-      "editorial": false,
-      "imageCredit": "ডেইলি বাংলাদেশ",
-      "imageSourceUrl": "",
-      "ogImageWidth": 0,
-      "ogImageHeight": 0,
-      "author": "ডেস্ক",
-      "published_at": "2026-12-09T03:15:14.118Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
-    },
-    {
-      "id": "rss9bd8cf04af7007",
-      "slug": "বড়দিনের-শুভেচ্ছা-জানাতে-কার্ড-পাঠানোর-দি",
-      "title": "বড়দিনের শুভেচ্ছা জানাতে কার্ড পাঠানোর দিন",
-      "summary": "বড়দিন উপলক্ষে প্রিয়জনকে শুভেচ্ছা জানাতে কার্ড পাঠানোর রীতি বহু বছরের পুরোনো। হাতে লেখা কয়েকটি আন্তরিক বাক্য, রঙিন নকশা কিংবা পরিবারের ছবি দিয়ে তৈরি কার্ড সবই উৎসবের আনন্দ ভাগ করে নেওয়ার মাধ্যম। এই ঐতিহ্যকে স্মরণ করতেই প্রতিবছর ৯ ডিসেম্বর পালিত হয় ‘ক্রিসমাস কার্ড ডে’ বা বড়দিনের শুভেচ্ছা কার্ড দিবস। য",
-      "body": "<p>বড়দিন উপলক্ষে প্রিয়জনকে শুভেচ্ছা জানাতে কার্ড পাঠানোর রীতি বহু বছরের পুরোনো। হাতে লেখা কয়েকটি আন্তরিক বাক্য, রঙিন নকশা কিংবা পরিবারের ছবি দিয়ে তৈরি কার্ড সবই উৎসবের আনন্দ ভাগ করে নেওয়ার মাধ্যম। এই ঐতিহ্যকে স্মরণ করতেই প্রতিবছর ৯ ডিসেম্বর পালিত হয় ‘ক্রিসমাস কার্ড ডে’ বা বড়দিনের শুভেচ্ছা কার্ড দিবস। য</p>\n<!--BNE-ED--><div class=\"bne-editorial\" style=\"margin:22px 0;padding:14px 16px;border-left:4px solid #c8102e;background:#faf7f7;border-radius:0 6px 6px 0\"><div style=\"font-weight:700;color:#c8102e;margin-bottom:6px;font-size:.95em\">বাংলা নিউজ এডিশন — সম্পাদকীয় বিশ্লেষণ</div><p style=\"margin:0\">ডিজিটাল যুগে ভার্চুয়াল বার্তার ভিড়ে হাতে লেখা কার্ডের এই চর্চা মানবিক সম্পর্কের গভীরতা ও আন্তরিকতা অটুট রাখার অনন্য মাধ্যম। এমন ঐতিহ্যবাহী আয়োজন পারিবারিক বন্ধন সুদৃঢ় করার পাশাপাশি উৎসবের মূল ধর্মীয় ও আধ্যাত্মিক আমেজকে স্মরণ করিয়ে দেয়।</p></div><!--/BNE-ED-->\n<p style=\"margin-top:20px;padding-top:14px;border-top:1px solid #e3e3e3;font-size:.94em;color:#444\">মূল খবর: <a href=\"https://www.banglatribune.com/lifestyle/986094/%E0%A6%AC%E0%A7%9C%E0%A6%A6%E0%A6%BF%E0%A6%A8%E0%A7%87%E0%A6%B0-%E0%A6%B6%E0%A7%81%E0%A6%AD%E0%A7%87%E0%A6%9A%E0%A7%8D%E0%A6%9B%E0%A6%BE-%E0%A6%9C%E0%A6%BE%E0%A6%A8%E0%A6%BE%E0%A6%A4%E0%A7%87-%E0%A6%95%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%A1-%E0%A6%AA%E0%A6%BE%E0%A6%A0%E0%A6%BE%E0%A6%A8%E0%A7%8B%E0%A6%B0-%E0%A6%A6%E0%A6%BF%E0%A6%A8\" rel=\"nofollow noopener\" target=\"_blank\" style=\"color:#c8102e;text-decoration:none;font-weight:600\">বাংলা ট্রিবিউন</a></p>",
-      "category": "ধর্ম",
-      "tags": [
-        "বাংলা ট্রিবিউন"
-      ],
-      "image": "img/rss9bd8cf04af7007-1200x630.jpg",
-      "og_image": "",
-      "editorial": false,
-      "imageCredit": "বাংলা ট্রিবিউন",
-      "imageSourceUrl": "",
-      "ogImageWidth": 0,
-      "ogImageHeight": 0,
-      "author": "ডেস্ক",
-      "published_at": "2026-12-09T03:15:00.626Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
-    },
-    {
-      "id": "rss87ee967ff56630",
-      "slug": "নেইমারের-সকালের-নাশতায়-ইডলি-আলু-পরোটা-ও-ল",
-      "title": "নেইমারের সকালের নাশতায় ইডলি, আলু পরোটা ও লাচ্ছি!",
-      "summary": "আবুধাবি গ্রাঁ প্রিতে শুবমান গিল ও কিম কার্দাশিয়ানের সঙ্গে সাক্ষাৎ। তারপর ভারতের ঐতিহ্যবাহী খাবারের স্বাদ নিয়ে ভারত সফরের শুরুটা বেশ ঘটনাবহুল কাটছে নেইমারের। প্রথমবারের মতো দেশটিতে এসে এবার সকালের নাশতায় ইডলি, আলু পরোটা ও লাচ্ছি খেতে দেখা গেছে ব্রাজিলিয়ান ফুটবল তারকাকে। ভারতীয় খাবার পছন্দ হওয়ায় ক্যাম",
-      "body": "<p>আবুধাবি গ্রাঁ প্রিতে শুবমান গিল ও কিম কার্দাশিয়ানের সঙ্গে সাক্ষাৎ। তারপর ভারতের ঐতিহ্যবাহী খাবারের স্বাদ নিয়ে ভারত সফরের শুরুটা বেশ ঘটনাবহুল কাটছে নেইমারের। প্রথমবারের মতো দেশটিতে এসে এবার সকালের নাশতায় ইডলি, আলু পরোটা ও লাচ্ছি খেতে দেখা গেছে ব্রাজিলিয়ান ফুটবল তারকাকে। ভারতীয় খাবার পছন্দ হওয়ায় ক্যাম</p>\n<!--BNE-ED--><div class=\"bne-editorial\" style=\"margin:22px 0;padding:14px 16px;border-left:4px solid #c8102e;background:#faf7f7;border-radius:0 6px 6px 0\"><div style=\"font-weight:700;color:#c8102e;margin-bottom:6px;font-size:.95em\">বাংলা নিউজ এডিশন — সম্পাদকীয় বিশ্লেষণ</div><p style=\"margin:0\">বৈশ্বিক ক্রীড়া তারকারা যখন কোনো দেশের সংস্কৃতির সঙ্গে এভাবে মিশে যান, তখন তা আন্তর্জাতিক ক্রীড়া কূটনীতি ও পর্যটনে ইতিবাচক বার্তা ছড়ায়। নেইমারের এই সম্পৃক্ততা ভবিষ্যতে ভারতসহ দক্ষিণ এশিয়ায় ফুটবলের বাণিজ্যিক প্রসার ঘটাতে সহায়ক হবে।</p></div><!--/BNE-ED-->\n<p style=\"margin-top:20px;padding-top:14px;border-top:1px solid #e3e3e3;font-size:.94em;color:#444\">মূল খবর: <a href=\"https://www.banglatribune.com/sport/football/986109/%E0%A6%A8%E0%A7%87%E0%A6%87%E0%A6%AE%E0%A6%BE%E0%A6%B0%E0%A7%87%E0%A6%B0-%E0%A6%B8%E0%A6%95%E0%A6%BE%E0%A6%B2%E0%A7%87%E0%A6%B0-%E0%A6%A8%E0%A6%BE%E0%A6%B6%E0%A6%A4%E0%A6%BE%E0%A7%9F-%E0%A6%87%E0%A6%A1%E0%A6%B2%E0%A6%BF-%E0%A6%86%E0%A6%B2%E0%A7%81-%E0%A6%AA%E0%A6%B0%E0%A7%8B%E0%A6%9F%E0%A6%BE-%E0%A6%93-%E0%A6%B2%E0%A6%BE%E0%A6%9A%E0%A7%8D%E0%A6%9B%E0%A6%BF\" rel=\"nofollow noopener\" target=\"_blank\" style=\"color:#c8102e;text-decoration:none;font-weight:600\">বাংলা ট্রিবিউন</a></p>",
-      "category": "খেলা",
-      "tags": [
-        "বাংলা ট্রিবিউন"
-      ],
-      "image": "img/%E0%A6%A8%E0%A7%87%E0%A6%87%E0%A6%AE%E0%A6%BE%E0%A6%B0%E0%A7%87%E0%A6%B0-%E0%A6%B8%E0%A6%95%E0%A6%BE%E0%A6%B2%E0%A7%87%E0%A6%B0-%E0%A6%A8%E0%A6%BE%E0%A6%B6%E0%A6%A4%E0%A6%BE%E0%A7%9F-%E0%A6%87%E0%A6%A1%E0%A6%B2%E0%A6%BF-%E0%A6%86%E0%A6%B2%E0%A7%81-%E0%A6%AA%E0%A6%B0%E0%A7%8B%E0%A6%9F%E0%A6%BE-%E0%A6%93-%E0%A6%B2.webp",
-      "og_image": "",
-      "editorial": false,
-      "imageCredit": "বাংলা ট্রিবিউন",
-      "imageSourceUrl": "",
-      "ogImageWidth": 0,
-      "ogImageHeight": 0,
-      "author": "ডেস্ক",
-      "published_at": "2026-12-09T03:15:00.622Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
-    },
-    {
-      "id": "rss6d799e27fc3c1f",
-      "slug": "এই-দিনে-মুক্ত-হয়েছিল-নেত্রকোনা",
-      "title": "এই দিনে মুক্ত হয়েছিল নেত্রকোনা",
-      "summary": "১৯৭১ সালের ৯ ডিসেম্বর। দীর্ঘ লড়াইয়ের পর হানাদারমুক্ত হয় নেত্রকোনা শহর। জীবন বাজি রেখে পাকিস্তানি বাহিনীর বিরুদ্ধে সম্মুখযুদ্ধে অংশ নেন বীর মুক্তিযোদ্ধারা। তিন দিক থেকে মুক্তিবাহিনীর আক্রমণের মুখে শেষ পর্যন্ত ময়মনসিংহের দিকে পালিয়ে যেতে বাধ্য হয় পাকিস্তানি সেনারা। মুক্ত হয় নেত্রকোনা। মুক্তিযুদ্ধে ১১ ",
-      "body": "<p>১৯৭১ সালের ৯ ডিসেম্বর। দীর্ঘ লড়াইয়ের পর হানাদারমুক্ত হয় নেত্রকোনা শহর। জীবন বাজি রেখে পাকিস্তানি বাহিনীর বিরুদ্ধে সম্মুখযুদ্ধে অংশ নেন বীর মুক্তিযোদ্ধারা। তিন দিক থেকে মুক্তিবাহিনীর আক্রমণের মুখে শেষ পর্যন্ত ময়মনসিংহের দিকে পালিয়ে যেতে বাধ্য হয় পাকিস্তানি সেনারা। মুক্ত হয় নেত্রকোনা। মুক্তিযুদ্ধে ১১ </p>\n<!--BNE-ED--><div class=\"bne-editorial\" style=\"margin:22px 0;padding:14px 16px;border-left:4px solid #c8102e;background:#faf7f7;border-radius:0 6px 6px 0\"><div style=\"font-weight:700;color:#c8102e;margin-bottom:6px;font-size:.95em\">বাংলা নিউজ এডিশন — সম্পাদকীয় বিশ্লেষণ</div><p style=\"margin:0\">মুক্তিযুদ্ধের গৌরবোজ্জ্বল ইতিহাস ও ভূ-রাজনৈতিক স্বাধীনতা আমাদের জাতীয় অস্তিত্বের অবিচ্ছেদ্য ভিত্তি। এ ধরনের বিজয়গাথা নতুন প্রজন্মের মাঝে দেশপ্রেম জাগ্রত করার পাশাপাশি সার্বভৌমত্ব রক্ষায় দৃঢ় সংকল্পবদ্ধ থাকতে প্রেরণা যোগায়।</p></div><!--/BNE-ED-->\n<p style=\"margin-top:20px;padding-top:14px;border-top:1px solid #e3e3e3;font-size:.94em;color:#444\">মূল খবর: <a href=\"https://www.banglatribune.com/others/986147/%E0%A6%8F%E0%A6%87-%E0%A6%A6%E0%A6%BF%E0%A6%A8%E0%A7%87-%E0%A6%AE%E0%A7%81%E0%A6%95%E0%A7%8D%E0%A6%A4-%E0%A6%B9%E0%A7%9F%E0%A7%87%E0%A6%9B%E0%A6%BF%E0%A6%B2-%E0%A6%A8%E0%A7%87%E0%A6%A4%E0%A7%8D%E0%A6%B0%E0%A6%95%E0%A7%8B%E0%A6%A8%E0%A6%BE\" rel=\"nofollow noopener\" target=\"_blank\" style=\"color:#c8102e;text-decoration:none;font-weight:600\">বাংলা ট্রিবিউন</a></p>",
-      "category": "আন্তর্জাতিক",
-      "tags": [
-        "বাংলা ট্রিবিউন"
-      ],
-      "image": "img/rss6d799e27fc3c1f-1200x630.jpg",
-      "og_image": "",
-      "editorial": false,
-      "imageCredit": "বাংলা ট্রিবিউন",
-      "imageSourceUrl": "",
-      "ogImageWidth": 0,
-      "ogImageHeight": 0,
-      "author": "ডেস্ক",
-      "published_at": "2026-12-09T03:15:00.616Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
-    },
-    {
-      "id": "rss4af2f1d9cd9777",
-      "slug": "বিদ্যালয়ে-ঢুকে-তোরা-গুপ্ত-বলে-শিক্ষকদের",
-      "title": "বিদ্যালয়ে ঢুকে ‘তোরা গুপ্ত’ বলে শিক্ষকদের মারধর করলেন বিএনপি নেতা",
-      "summary": "নরসিংদীর পলাশ উপজেলায় ‘তোরা গুপ্ত’ বলে একটি সরকারি প্রাথমিক বিদ্যালয়ের প্রধান শিক্ষকসহ মাদ্রাসার ছয় শিক্ষককে মারধরের অভিযোগ উঠেছে স্থানীয় এক বিএনপি নেতার বিরুদ্ধে। মঙ্গলবার (৮ ডিসেম্বর) দুপুরে উপজেলার ঘোড়াশাল পৌর এলাকার আঁটিয়াগাঁও পৌর প্রাথমিক বিদ্যালয়ের প্রধান শিক্ষকের কক্ষে এ ঘটনা ঘটে। সন্ধ্যায় মা",
-      "body": "<p>নরসিংদীর পলাশ উপজেলায় ‘তোরা গুপ্ত’ বলে একটি সরকারি প্রাথমিক বিদ্যালয়ের প্রধান শিক্ষকসহ মাদ্রাসার ছয় শিক্ষককে মারধরের অভিযোগ উঠেছে স্থানীয় এক বিএনপি নেতার বিরুদ্ধে। মঙ্গলবার (৮ ডিসেম্বর) দুপুরে উপজেলার ঘোড়াশাল পৌর এলাকার আঁটিয়াগাঁও পৌর প্রাথমিক বিদ্যালয়ের প্রধান শিক্ষকের কক্ষে এ ঘটনা ঘটে। সন্ধ্যায় মা</p>\n<!--BNE-ED--><div class=\"bne-editorial\" style=\"margin:22px 0;padding:14px 16px;border-left:4px solid #c8102e;background:#faf7f7;border-radius:0 6px 6px 0\"><div style=\"font-weight:700;color:#c8102e;margin-bottom:6px;font-size:.95em\">বাংলা নিউজ এডিশন — সম্পাদকীয় বিশ্লেষণ</div><p style=\"margin:0\">শিক্ষা প্রতিষ্ঠানে রাজনৈতিক প্রভাব বিস্তার ও শিক্ষকদের ওপর হামলা চরম উদ্বেগজনক, যা শিক্ষার সুষ্ঠু পরিবেশকে বাধাগ্রস্ত করছে। স্থানীয় সচেতন মহলকে এমন নৈরাজ্যের প্রতিবাদে সোচ্চার হতে হবে এবং প্রশাসনের উচিত দোষীদের বিরুদ্ধে দ্রুত আইনি ব্যবস্থা গ্রহণ করা।</p></div><!--/BNE-ED-->\n<p style=\"margin-top:20px;padding-top:14px;border-top:1px solid #e3e3e3;font-size:.94em;color:#444\">মূল খবর: <a href=\"https://www.banglatribune.com/country/dhaka/986181/%E0%A6%AC%E0%A6%BF%E0%A6%A6%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%B2%E0%A7%9F%E0%A7%87-%E0%A6%A2%E0%A7%81%E0%A6%95%E0%A7%87-%E2%80%98%E0%A6%A4%E0%A7%8B%E0%A6%B0%E0%A6%BE-%E0%A6%97%E0%A7%81%E0%A6%AA%E0%A7%8D%E0%A6%A4%E2%80%99-%E0%A6%AC%E0%A6%B2%E0%A7%87-%E0%A6%B6%E0%A6%BF%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A6%95%E0%A6%A6%E0%A7%87%E0%A6%B0-%E0%A6%AE%E0%A6%BE%E0%A6%B0%E0%A6%A7%E0%A6%B0\" rel=\"nofollow noopener\" target=\"_blank\" style=\"color:#c8102e;text-decoration:none;font-weight:600\">বাংলা ট্রিবিউন</a></p>",
-      "category": "সারাদেশ",
-      "tags": [
-        "বাংলা ট্রিবিউন"
-      ],
-      "image": "img/%E0%A6%AC%E0%A6%BF%E0%A6%A6%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%B2%E0%A7%9F%E0%A7%87-%E0%A6%A2%E0%A7%81%E0%A6%95%E0%A7%87-%E0%A6%A4%E0%A7%8B%E0%A6%B0%E0%A6%BE-%E0%A6%97%E0%A7%81%E0%A6%AA%E0%A7%8D%E0%A6%A4-%E0%A6%AC%E0%A6%B2%E0%A7%87-%E0%A6%B6%E0%A6%BF%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A6%95%E0%A6%A6%E0%A7%87%E0%A6%B0.webp",
-      "og_image": "",
-      "editorial": false,
-      "imageCredit": "বাংলা ট্রিবিউন",
-      "imageSourceUrl": "",
-      "ogImageWidth": 0,
-      "ogImageHeight": 0,
-      "author": "ডেস্ক",
-      "published_at": "2026-12-09T03:15:00.612Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
-    },
-    {
-      "id": "rssde88d613d85dd4",
-      "slug": "আবু-সাঈদের-গ্রাফিতিতে-কালি-ছাত্রদল-ও-শিব",
-      "title": "আবু সাঈদের গ্রাফিতিতে কালি, ছাত্রদল ও শিবিরের কড়া হুঁশিয়ারি",
-      "summary": "রংপুরের বেগম রোকেয়া বিশ্ববিদ্যালয়ের (বেরোবি) ক্যাফেটেরিয়ায় থাকা শহীদ আবু সাঈদের গ্রাফিতিতে কালি দিয়ে মুছে ফেলার অভিযোগ উঠেছে নিষিদ্ধঘোষিত সংগঠন বাংলাদেশ ছাত্রলীগের বিরুদ্ধে। মঙ্গলবার (৮ ডিসেম্বর) রাত ৯টা থেকে ১১টার মধ্যে এ ঘটনা ঘটেছে বলে ধারণা করা হচ্ছে। ঘটনাটি জানাজানি হওয়ার পর বিশ্ববিদ্যালয় ক্যাম্",
-      "body": "<p>রংপুরের বেগম রোকেয়া বিশ্ববিদ্যালয়ের (বেরোবি) ক্যাফেটেরিয়ায় থাকা শহীদ আবু সাঈদের গ্রাফিতিতে কালি দিয়ে মুছে ফেলার অভিযোগ উঠেছে নিষিদ্ধঘোষিত সংগঠন বাংলাদেশ ছাত্রলীগের বিরুদ্ধে। মঙ্গলবার (৮ ডিসেম্বর) রাত ৯টা থেকে ১১টার মধ্যে এ ঘটনা ঘটেছে বলে ধারণা করা হচ্ছে। ঘটনাটি জানাজানি হওয়ার পর বিশ্ববিদ্যালয় ক্যাম্</p>\n<!--BNE-ED--><div class=\"bne-editorial\" style=\"margin:22px 0;padding:14px 16px;border-left:4px solid #c8102e;background:#faf7f7;border-radius:0 6px 6px 0\"><div style=\"font-weight:700;color:#c8102e;margin-bottom:6px;font-size:.95em\">বাংলা নিউজ এডিশন — সম্পাদকীয় বিশ্লেষণ</div><p style=\"margin:0\">শহীদ স্মৃতির অবমাননা কেবল রাজনৈতিক প্রতিহিংসা নয়, বরং এটি সামাজিক সম্প্রীতি ও নৈতিক মূল্যবোধের চরম লঙ্ঘন। এমন ন্যক্কারজনক কর্মকাণ্ড ধর্মীয় ও মানবিক দৃষ্টিকোণ থেকে নিন্দনীয়, যা ক্যাম্পাসের শান্ত পরিবেশকে অস্থির করে তুলতে পারে। আইনের কঠোর প্রয়োগের মাধ্যমে এমন উসকানিমূলক অপতৎপরতা রোধ করা এখন সময়ের দাবি।</p></div><!--/BNE-ED-->\n<p style=\"margin-top:20px;padding-top:14px;border-top:1px solid #e3e3e3;font-size:.94em;color:#444\">মূল খবর: <a href=\"https://www.banglatribune.com/country/rangpur/986182/%E0%A6%86%E0%A6%AC%E0%A7%81-%E0%A6%B8%E0%A6%BE%E0%A6%88%E0%A6%A6%E0%A7%87%E0%A6%B0-%E0%A6%97%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%AB%E0%A6%BF%E0%A6%A4%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%95%E0%A6%BE%E0%A6%B2%E0%A6%BF-%E0%A6%9B%E0%A6%BE%E0%A6%A4%E0%A7%8D%E0%A6%B0%E0%A6%A6%E0%A6%B2-%E0%A6%93-%E0%A6%B6%E0%A6%BF%E0%A6%AC%E0%A6%BF%E0%A6%B0%E0%A7%87%E0%A6%B0-%E0%A6%95%E0%A7%9C%E0%A6%BE\" rel=\"nofollow noopener\" target=\"_blank\" style=\"color:#c8102e;text-decoration:none;font-weight:600\">বাংলা ট্রিবিউন</a></p>",
-      "category": "ধর্ম",
-      "tags": [
-        "বাংলা ট্রিবিউন"
-      ],
-      "image": "img/%E0%A6%86%E0%A6%AC%E0%A7%81-%E0%A6%B8%E0%A6%BE%E0%A6%88%E0%A6%A6%E0%A7%87%E0%A6%B0-%E0%A6%97%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%AB%E0%A6%BF%E0%A6%A4%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%95%E0%A6%BE%E0%A6%B2%E0%A6%BF-%E0%A6%9B%E0%A6%BE%E0%A6%A4%E0%A7%8D%E0%A6%B0%E0%A6%A6%E0%A6%B2-%E0%A6%93-%E0%A6%B6%E0%A6%BF%E0%A6%AC.webp",
-      "og_image": "",
-      "editorial": false,
-      "imageCredit": "বাংলা ট্রিবিউন",
-      "imageSourceUrl": "",
-      "ogImageWidth": 0,
-      "ogImageHeight": 0,
-      "author": "ডেস্ক",
-      "published_at": "2026-12-09T03:15:00.604Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
-    },
-    {
-      "id": "rss213604a5f061f9",
-      "slug": "জিম্মি-তিনজনের-অবস্থান-সম্পর্কে-অবগত-নির",
-      "title": "জিম্মি তিনজনের অবস্থান সম্পর্কে অবগত নিরাপত্তা বাহিনী: বান্দরবান রিজিয়ন কমান্ডার",
-      "summary": "সশস্ত্র গোষ্ঠী কুকি-চিন ন্যাশনাল ফ্রন্টের (কেএনএফ) হাতে অপহৃত এক বিজিবি সদস্যসহ তিনজনের অবস্থান সম্পর্কে অবগত রয়েছে নিরাপত্তা বাহিনী। তবে কৌশলগত কারণে তাঁদের সুনির্দিষ্ট অবস্থান প্রকাশ করা হয়নি। জিম্মিদের জীবিত ও অক্ষত অবস্থায় ফিরিয়ে আনতে সর্বোচ্চ...",
-      "body": "<p>সশস্ত্র গোষ্ঠী কুকি-চিন ন্যাশনাল ফ্রন্টের (কেএনএফ) হাতে অপহৃত এক বিজিবি সদস্যসহ তিনজনের অবস্থান সম্পর্কে অবগত রয়েছে নিরাপত্তা বাহিনী। তবে কৌশলগত কারণে তাঁদের সুনির্দিষ্ট অবস্থান প্রকাশ করা হয়নি। জিম্মিদের জীবিত ও অক্ষত অবস্থায় ফিরিয়ে আনতে সর্বোচ্চ...</p>\n<!--BNE-ED--><div class=\"bne-editorial\" style=\"margin:22px 0;padding:14px 16px;border-left:4px solid #c8102e;background:#faf7f7;border-radius:0 6px 6px 0\"><div style=\"font-weight:700;color:#c8102e;margin-bottom:6px;font-size:.95em\">বাংলা নিউজ এডিশন — সম্পাদকীয় বিশ্লেষণ</div><p style=\"margin:0\">পার্বত্য অঞ্চলে চলমান এই অস্থিরতা সাধারণ মানুষের মনে দীর্ঘস্থায়ী নিরাপত্তাহীনতা তৈরি করছে। জিম্মিদের দ্রুত ও অক্ষত উদ্ধারই এখন স্থিতিশীলতা ফেরানোর প্রধান চাবিকাঠি। কঠোর পেশাদারিত্বের মাধ্যমে পরিস্থিতি নিয়ন্ত্রণ করে জনমনে আস্থা ফিরিয়ে আনা জরুরি।</p></div><!--/BNE-ED-->\n<p style=\"margin-top:20px;padding-top:14px;border-top:1px solid #e3e3e3;font-size:.94em;color:#444\">মূল খবর: <a href=\"https://www.bd-journal.com/bangladesh/316905/জিম্মি-তিনজনের-অবস্থান-সম্পর্কে-অবগত-নিরাপত্তা-বাহিনী-বান্দরবান-রিজিয়ন-কমান্ডার\" rel=\"nofollow noopener\" target=\"_blank\" style=\"color:#c8102e;text-decoration:none;font-weight:600\">বাংলাদেশ জার্নাল</a></p>",
-      "category": "জাতীয়",
-      "tags": [
-        "বাংলাদেশ জার্নাল"
-      ],
-      "image": "img/rss213604a5f061f9-1200x630.jpg",
-      "og_image": "",
-      "editorial": false,
-      "imageCredit": "বাংলাদেশ জার্নাল",
-      "imageSourceUrl": "",
-      "ogImageWidth": 0,
-      "ogImageHeight": 0,
-      "author": "ডেস্ক",
-      "published_at": "2026-12-09T03:00:06.915Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
-    },
-    {
-      "id": "rsse781da081aa107",
-      "slug": "হুথিদের-হামলায়-রিয়াদের-একটি-ভবন-ক্ষতিগ্র",
-      "title": "হুথিদের হামলায় রিয়াদের একটি ভবন ক্ষতিগ্রস্ত",
-      "summary": "ইয়েমেনের হুথি বিদ্রোহীদের হামলায় সৌদি আরবের রাজধানী রিয়াদের একটি টাওয়ার ক্ষতিগ্রস্ত হয়েছে। ক্ষয়ক্ষতির পরিমাণ নিরূপণে কাজ করছে সংশ্লিষ্ট কর্তৃপক্ষ। বুধবার (৯ ডিসেম্বর) সৌদি নেতৃত্বাধীন সামরিক জোটের পক্ষ থেকে এ তথ্য জানানো হয়েছে। কাতারভিত্তিক সংবাদমাধ্যম আল জাজিরা এ খবর জানিয়েছে। সামাজিক যোগাযোগমাধ্যম",
-      "body": "<p>ইয়েমেনের হুথি বিদ্রোহীদের হামলায় সৌদি আরবের রাজধানী রিয়াদের একটি টাওয়ার ক্ষতিগ্রস্ত হয়েছে। ক্ষয়ক্ষতির পরিমাণ নিরূপণে কাজ করছে সংশ্লিষ্ট কর্তৃপক্ষ। বুধবার (৯ ডিসেম্বর) সৌদি নেতৃত্বাধীন সামরিক জোটের পক্ষ থেকে এ তথ্য জানানো হয়েছে। কাতারভিত্তিক সংবাদমাধ্যম আল জাজিরা এ খবর জানিয়েছে। সামাজিক যোগাযোগমাধ্যম</p>\n<!--BNE-ED--><div class=\"bne-editorial\" style=\"margin:22px 0;padding:14px 16px;border-left:4px solid #c8102e;background:#faf7f7;border-radius:0 6px 6px 0\"><div style=\"font-weight:700;color:#c8102e;margin-bottom:6px;font-size:.95em\">বাংলা নিউজ এডিশন — সম্পাদকীয় বিশ্লেষণ</div><p style=\"margin:0\">মধ্যপ্রাচ্যের ভূ-রাজনৈতিক অস্থিরতা বিশ্ব অর্থনীতি ও প্রবাসী শ্রমিকদের নিরাপত্তা নিয়ে নতুন শঙ্কা তৈরি করেছে। স্থানীয় প্রবাসীদের সর্বোচ্চ সতর্ক থাকা এবং দূতাবাসগুলোর জরুরি নির্দেশনা মেনে চলা এখন সময়ের দাবি। পরিস্থিতি পর্যবেক্ষণে রেখে প্রবাসীদের নিরাপত্তার স্বার্থে কূটনৈতিক সক্রিয়তা বাড়ানো জরুরি।</p></div><!--/BNE-ED-->\n<p style=\"margin-top:20px;padding-top:14px;border-top:1px solid #e3e3e3;font-size:.94em;color:#444\">মূল খবর: <a href=\"https://www.banglatribune.com/foreign/middle-east/986178/%E0%A6%B9%E0%A7%81%E0%A6%A5%E0%A6%BF%E0%A6%A6%E0%A7%87%E0%A6%B0-%E0%A6%B9%E0%A6%BE%E0%A6%AE%E0%A6%B2%E0%A6%BE%E0%A7%9F-%E0%A6%B0%E0%A6%BF%E0%A7%9F%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B0-%E0%A6%8F%E0%A6%95%E0%A6%9F%E0%A6%BF-%E0%A6%AD%E0%A6%AC%E0%A6%A8-%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A6%A4%E0%A6%BF%E0%A6%97%E0%A7%8D%E0%A6%B0%E0%A6%B8%E0%A7%8D%E0%A6%A4\" rel=\"nofollow noopener\" target=\"_blank\" style=\"color:#c8102e;text-decoration:none;font-weight:600\">বাংলা ট্রিবিউন</a></p>",
-      "category": "সারাদেশ",
-      "tags": [
-        "বাংলা ট্রিবিউন"
-      ],
-      "image": "img/%E0%A6%B9%E0%A7%81%E0%A6%A5%E0%A6%BF%E0%A6%A6%E0%A7%87%E0%A6%B0-%E0%A6%B9%E0%A6%BE%E0%A6%AE%E0%A6%B2%E0%A6%BE%E0%A7%9F-%E0%A6%B0%E0%A6%BF%E0%A7%9F%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B0-%E0%A6%8F%E0%A6%95%E0%A6%9F%E0%A6%BF-%E0%A6%AD%E0%A6%AC%E0%A6%A8-%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A6%A4%E0%A6%BF%E0%A6%97%E0%A7%8D%E0%A6%B0.webp",
-      "og_image": "",
-      "editorial": false,
-      "imageCredit": "বাংলা ট্রিবিউন",
-      "imageSourceUrl": "",
-      "ogImageWidth": 0,
-      "ogImageHeight": 0,
-      "author": "ডেস্ক",
-      "published_at": "2026-12-09T03:00:06.602Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
-    },
-    {
-      "id": "rss6d3927950f4b54",
-      "slug": "রাত-আলোকিত-করার-পরিকল্পনায়-কেন-আতঙ্ক",
-      "title": "রাত আলোকিত করার পরিকল্পনায় কেন আতঙ্ক?",
-      "summary": "কক্ষপথে বিশাল আয়না পাঠিয়ে সূর্যের আলো প্রতিফলিত করে পৃথিবীর রাত আলোকিত করার একটি পরিকল্পনা তীব্র বিরোধিতার মুখে পড়েছে। ক্যালিফোর্নিয়াভিত্তিক স্টার্টআপ রিফ্লেক্ট অরবিটাল-এর পরীক্ষামূলক স্যাটেলাইট ‘ইয়ারেন্দিল-১’ ২০২৭ সালে উৎক্ষেপণের কথা রয়েছে। প্রায় একটি টেনিস কোর্টের সমান আয়নার সাহায্যে সূর্যাস্তের প",
-      "body": "<p>কক্ষপথে বিশাল আয়না পাঠিয়ে সূর্যের আলো প্রতিফলিত করে পৃথিবীর রাত আলোকিত করার একটি পরিকল্পনা তীব্র বিরোধিতার মুখে পড়েছে। ক্যালিফোর্নিয়াভিত্তিক স্টার্টআপ রিফ্লেক্ট অরবিটাল-এর পরীক্ষামূলক স্যাটেলাইট ‘ইয়ারেন্দিল-১’ ২০২৭ সালে উৎক্ষেপণের কথা রয়েছে। প্রায় একটি টেনিস কোর্টের সমান আয়নার সাহায্যে সূর্যাস্তের প</p>\n<!--BNE-ED--><div class=\"bne-editorial\" style=\"margin:22px 0;padding:14px 16px;border-left:4px solid #c8102e;background:#faf7f7;border-radius:0 6px 6px 0\"><div style=\"font-weight:700;color:#c8102e;margin-bottom:6px;font-size:.95em\">বাংলা নিউজ এডিশন — সম্পাদকীয় বিশ্লেষণ</div><p style=\"margin:0\">কৃত্রিম উপায়ে রাতকে আলোকিত করার এই উদ্যোগ খেলাধুলার প্রাকৃতিক পরিবেশ ও জৈবিক ছন্দকে চরম বিপর্যয়ের মুখে ঠেলে দিতে পারে। আলোর এই অস্বাভাবিক উপস্থিতি স্টেডিয়ামের আলোকসজ্জা ও খেলোয়াড়দের স্বাভাবিক প্রস্তুতির ওপর বিরূপ প্রভাব ফেলতে পারে।</p></div><!--/BNE-ED-->\n<p style=\"margin-top:20px;padding-top:14px;border-top:1px solid #e3e3e3;font-size:.94em;color:#444\">মূল খবর: <a href=\"https://www.banglatribune.com/foreign/america/986129/%E0%A6%B0%E0%A6%BE%E0%A6%A4-%E0%A6%86%E0%A6%B2%E0%A7%8B%E0%A6%95%E0%A6%BF%E0%A6%A4-%E0%A6%95%E0%A6%B0%E0%A6%BE%E0%A6%B0-%E0%A6%AA%E0%A6%B0%E0%A6%BF%E0%A6%95%E0%A6%B2%E0%A7%8D%E0%A6%AA%E0%A6%A8%E0%A6%BE%E0%A7%9F-%E0%A6%95%E0%A7%87%E0%A6%A8-%E0%A6%86%E0%A6%A4%E0%A6%99%E0%A7%8D%E0%A6%95\" rel=\"nofollow noopener\" target=\"_blank\" style=\"color:#c8102e;text-decoration:none;font-weight:600\">বাংলা ট্রিবিউন</a></p>",
-      "category": "খেলা",
-      "tags": [
-        "বাংলা ট্রিবিউন"
-      ],
-      "image": "img/%E0%A6%B0%E0%A6%BE%E0%A6%A4-%E0%A6%86%E0%A6%B2%E0%A7%8B%E0%A6%95%E0%A6%BF%E0%A6%A4-%E0%A6%95%E0%A6%B0%E0%A6%BE%E0%A6%B0-%E0%A6%AA%E0%A6%B0%E0%A6%BF%E0%A6%95%E0%A6%B2%E0%A7%8D%E0%A6%AA%E0%A6%A8%E0%A6%BE%E0%A7%9F-%E0%A6%95%E0%A7%87%E0%A6%A8-%E0%A6%86%E0%A6%A4%E0%A6%99%E0%A7%8D%E0%A6%95.webp",
-      "og_image": "",
-      "editorial": false,
-      "imageCredit": "বাংলা ট্রিবিউন",
-      "imageSourceUrl": "",
-      "ogImageWidth": 0,
-      "ogImageHeight": 0,
-      "author": "ডেস্ক",
-      "published_at": "2026-12-09T03:00:06.517Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
-    },
-    {
-      "id": "rss0590ff31132b19",
-      "slug": "বড়-পুকুরপাড়ে-দাঁড়িয়ে-আছে-শতবর্ষী-স্মৃতি",
-      "title": "বড় পুকুরপাড়ে দাঁড়িয়ে আছে শতবর্ষী স্মৃতি",
-      "summary": "নেত্রকোনা শহরের পুরোনো ইতিহাস ও স্থাপত্যের স্মারকগুলোর মধ্যে আনন্দ মজুমদার ভবন একটি উল্লেখযোগ্য নাম। পৌরশহরের নিউ টাউন এলাকার বড় পুকুরপাড়ে অবস্থিত এই পুরোনো বাড়িটি স্থানীয় ইতিহাসের সঙ্গে জড়িয়ে আছে। ভবনটির নামকরণ হয়েছে দত্ত স্কুলের কৃতী ছাত্র আনন্দ মজুমদারের পরিবারের স্মৃতিকে ঘিরে। সময়ের সঙ্গে ভবনটির",
-      "body": "<p>নেত্রকোনা শহরের পুরোনো ইতিহাস ও স্থাপত্যের স্মারকগুলোর মধ্যে আনন্দ মজুমদার ভবন একটি উল্লেখযোগ্য নাম। পৌরশহরের নিউ টাউন এলাকার বড় পুকুরপাড়ে অবস্থিত এই পুরোনো বাড়িটি স্থানীয় ইতিহাসের সঙ্গে জড়িয়ে আছে। ভবনটির নামকরণ হয়েছে দত্ত স্কুলের কৃতী ছাত্র আনন্দ মজুমদারের পরিবারের স্মৃতিকে ঘিরে। সময়ের সঙ্গে ভবনটির</p>\n<!--BNE-ED--><div class=\"bne-editorial\" style=\"margin:22px 0;padding:14px 16px;border-left:4px solid #c8102e;background:#faf7f7;border-radius:0 6px 6px 0\"><div style=\"font-weight:700;color:#c8102e;margin-bottom:6px;font-size:.95em\">বাংলা নিউজ এডিশন — সম্পাদকীয় বিশ্লেষণ</div><p style=\"margin:0\">ঐতিহাসিক স্থাপত্য রক্ষায় স্থানীয়দের সচেতনতা নতুন প্রজন্মের কাছে শেকড়ের পরিচয় তুলে ধরার পাশাপাশি শিক্ষার পরিবেশকে সমৃদ্ধ করে। অভিভাবক ও শিক্ষার্থীদের উচিত এমন নিদর্শনের সংরক্ষণ ও ইতিহাস চর্চায় সক্রিয় ভূমিকা রাখা, যা তাদের মানবিক বোধ জাগ্রত করবে।</p></div><!--/BNE-ED-->\n<p style=\"margin-top:20px;padding-top:14px;border-top:1px solid #e3e3e3;font-size:.94em;color:#444\">মূল খবর: <a href=\"https://www.banglatribune.com/journey/986100/%E0%A6%AC%E0%A7%9C-%E0%A6%AA%E0%A7%81%E0%A6%95%E0%A7%81%E0%A6%B0%E0%A6%AA%E0%A6%BE%E0%A7%9C%E0%A7%87-%E0%A6%A6%E0%A6%BE%E0%A6%81%E0%A7%9C%E0%A6%BF%E0%A7%9F%E0%A7%87-%E0%A6%86%E0%A6%9B%E0%A7%87-%E0%A6%B6%E0%A6%A4%E0%A6%AC%E0%A6%B0%E0%A7%8D%E0%A6%B7%E0%A7%80-%E0%A6%B8%E0%A7%8D%E0%A6%AE%E0%A7%83%E0%A6%A4%E0%A6%BF\" rel=\"nofollow noopener\" target=\"_blank\" style=\"color:#c8102e;text-decoration:none;font-weight:600\">বাংলা ট্রিবিউন</a></p>",
-      "category": "শিক্ষা",
-      "tags": [
-        "বাংলা ট্রিবিউন"
-      ],
-      "image": "img/rss0590ff31132b19-1200x630.jpg",
-      "og_image": "",
-      "editorial": false,
-      "imageCredit": "বাংলা ট্রিবিউন",
-      "imageSourceUrl": "",
-      "ogImageWidth": 0,
-      "ogImageHeight": 0,
-      "author": "ডেস্ক",
-      "published_at": "2026-12-09T02:45:10.194Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
-    },
-    {
-      "id": "rss2d96d813980ce2",
-      "slug": "জবি-রিপোর্টার্স-ইউনিটির-সভাপতি-সম্পদ-সাধ",
-      "title": "জবি রিপোর্টার্স ইউনিটির সভাপতি সম্পদ, সাধারণ সম্পাদক রাফীদ",
-      "summary": "জগন্নাথ বিশ্ববিদ্যালয় রিপোর্টার্স ইউনিটির (জবিরিইউ) ২০২৬-২৭ মেয়াদের কার্যনির্বাহী কমিটি ঘোষণা করা হয়েছে। এতে সভাপতি নির্বাচিত হয়েছেন আরটিভির বিশ্ববিদ্যালয় সংবাদদাতা আবুবকর সম্পদ এবং সাধারণ সম্পাদক হয়েছেন দূরবীণ নিউজের মাল্টিমিডিয়া রিপোর্টার রাফীদ আদ দ্বীন রাঈম। মঙ্গলবার (৮ ডিসেম্বর) জগন্নাথ বিশ্ববি",
-      "body": "<p>জগন্নাথ বিশ্ববিদ্যালয় রিপোর্টার্স ইউনিটির (জবিরিইউ) ২০২৬-২৭ মেয়াদের কার্যনির্বাহী কমিটি ঘোষণা করা হয়েছে। এতে সভাপতি নির্বাচিত হয়েছেন আরটিভির বিশ্ববিদ্যালয় সংবাদদাতা আবুবকর সম্পদ এবং সাধারণ সম্পাদক হয়েছেন দূরবীণ নিউজের মাল্টিমিডিয়া রিপোর্টার রাফীদ আদ দ্বীন রাঈম। মঙ্গলবার (৮ ডিসেম্বর) জগন্নাথ বিশ্ববি</p>\n<!--BNE-ED--><div class=\"bne-editorial\" style=\"margin:22px 0;padding:14px 16px;border-left:4px solid #c8102e;background:#faf7f7;border-radius:0 6px 6px 0\"><div style=\"font-weight:700;color:#c8102e;margin-bottom:6px;font-size:.95em\">বাংলা নিউজ এডিশন — সম্পাদকীয় বিশ্লেষণ</div><p style=\"margin:0\">শিক্ষাঙ্গনের সাংবাদিকতা চর্চা ও বস্তুনিষ্ঠ তথ্যের প্রবাহ নিশ্চিত করতে নতুন এই নেতৃত্বের ভূমিকা অত্যন্ত গুরুত্বপূর্ণ। তাদের সততা ও সাহসিকতা ক্যাম্পাসের সংকট নিরসনে এবং সাধারণ শিক্ষার্থীদের কণ্ঠস্বর হিসেবে কাজ করবে বলে আমাদের প্রত্যাশা।</p></div><!--/BNE-ED-->\n<p style=\"margin-top:20px;padding-top:14px;border-top:1px solid #e3e3e3;font-size:.94em;color:#444\">মূল খবর: <a href=\"https://www.banglatribune.com/my-campus/986174/%E0%A6%9C%E0%A6%AC%E0%A6%BF-%E0%A6%B0%E0%A6%BF%E0%A6%AA%E0%A7%8B%E0%A6%B0%E0%A7%8D%E0%A6%9F%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%B8-%E0%A6%87%E0%A6%89%E0%A6%A8%E0%A6%BF%E0%A6%9F%E0%A6%BF%E0%A6%B0-%E0%A6%B8%E0%A6%AD%E0%A6%BE%E0%A6%AA%E0%A6%A4%E0%A6%BF-%E0%A6%B8%E0%A6%AE%E0%A7%8D%E0%A6%AA%E0%A6%A6-%E0%A6%B8%E0%A6%BE%E0%A6%A7%E0%A6%BE%E0%A6%B0%E0%A6%A3\" rel=\"nofollow noopener\" target=\"_blank\" style=\"color:#c8102e;text-decoration:none;font-weight:600\">বাংলা ট্রিবিউন</a></p>",
-      "category": "জাতীয়",
-      "tags": [
-        "বাংলা ট্রিবিউন"
-      ],
-      "image": "img/%E0%A6%9C%E0%A6%AC%E0%A6%BF-%E0%A6%B0%E0%A6%BF%E0%A6%AA%E0%A7%8B%E0%A6%B0%E0%A7%8D%E0%A6%9F%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%B8-%E0%A6%87%E0%A6%89%E0%A6%A8%E0%A6%BF%E0%A6%9F%E0%A6%BF%E0%A6%B0-%E0%A6%B8%E0%A6%AD%E0%A6%BE%E0%A6%AA%E0%A6%A4%E0%A6%BF-%E0%A6%B8%E0%A6%AE%E0%A7%8D%E0%A6%AA%E0%A6%A6-%E0%A6%B8%E0%A6%BE%E0%A6%A7.webp",
-      "og_image": "",
-      "editorial": false,
-      "imageCredit": "বাংলা ট্রিবিউন",
-      "imageSourceUrl": "",
-      "ogImageWidth": 0,
-      "ogImageHeight": 0,
-      "author": "ডেস্ক",
-      "published_at": "2026-12-09T02:45:10.190Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
-    },
-    {
-      "id": "rssa67da3a809abcc",
-      "slug": "বিশ্ববাজারে-বাড়লো-জ্বালানি-তেলের-দাম",
-      "title": "বিশ্ববাজারে বাড়লো জ্বালানি তেলের দাম",
-      "summary": "মধ্যপ্রাচ্যের চলমান পরিস্থিতির ওপর ব্যবসায়ীদের তীক্ষ্ণ নজরদারি এবং ওই অঞ্চলে সরবরাহ বিঘ্নিত হওয়ার আশঙ্কায় বিশ্ববাজারে জ্বালানি তেলের দাম বেড়েছে। আন্তর্জাতিক বাজারে ব্রেন্ট ক্রুড ফিউচারের দাম ১ শতাংশ বেড়ে ব্যারেলপ্রতি ৯০ দশমিক ৭৫ মার্কিন ডলারে দাঁড়িয়েছে। বুধবার (৯ ডিসেম্বর) বার্তা সংস্থা রয়টার্সের প্",
-      "body": "<p>মধ্যপ্রাচ্যের চলমান পরিস্থিতির ওপর ব্যবসায়ীদের তীক্ষ্ণ নজরদারি এবং ওই অঞ্চলে সরবরাহ বিঘ্নিত হওয়ার আশঙ্কায় বিশ্ববাজারে জ্বালানি তেলের দাম বেড়েছে। আন্তর্জাতিক বাজারে ব্রেন্ট ক্রুড ফিউচারের দাম ১ শতাংশ বেড়ে ব্যারেলপ্রতি ৯০ দশমিক ৭৫ মার্কিন ডলারে দাঁড়িয়েছে। বুধবার (৯ ডিসেম্বর) বার্তা সংস্থা রয়টার্সের প্</p>\n<!--BNE-ED--><div class=\"bne-editorial\" style=\"margin:22px 0;padding:14px 16px;border-left:4px solid #c8102e;background:#faf7f7;border-radius:0 6px 6px 0\"><div style=\"font-weight:700;color:#c8102e;margin-bottom:6px;font-size:.95em\">বাংলা নিউজ এডিশন — সম্পাদকীয় বিশ্লেষণ</div><p style=\"margin:0\">জ্বালানি তেলের এই মূল্যবৃদ্ধি দেশের আমদানি ব্যয় বাড়িয়ে উৎপাদন ও পরিবহন খাতে বড় ধরনের চাপ সৃষ্টি করবে। বাজারের অস্থিরতা দীর্ঘায়িত হলে নিত্যপণ্যের ওপর নেতিবাচক প্রভাব পড়বে, যা সাধারণ মানুষের জীবনযাত্রার ব্যয় আরও বাড়িয়ে দিতে পারে।</p></div><!--/BNE-ED-->\n<p style=\"margin-top:20px;padding-top:14px;border-top:1px solid #e3e3e3;font-size:.94em;color:#444\">মূল খবর: <a href=\"https://www.banglatribune.com/foreign/america/986175/%E0%A6%AC%E0%A6%BF%E0%A6%B6%E0%A7%8D%E0%A6%AC%E0%A6%AC%E0%A6%BE%E0%A6%9C%E0%A6%BE%E0%A6%B0%E0%A7%87-%E0%A6%AC%E0%A6%BE%E0%A7%9C%E0%A6%B2%E0%A7%8B-%E0%A6%9C%E0%A7%8D%E0%A6%AC%E0%A6%BE%E0%A6%B2%E0%A6%BE%E0%A6%A8%E0%A6%BF-%E0%A6%A4%E0%A7%87%E0%A6%B2%E0%A7%87%E0%A6%B0-%E0%A6%A6%E0%A6%BE%E0%A6%AE\" rel=\"nofollow noopener\" target=\"_blank\" style=\"color:#c8102e;text-decoration:none;font-weight:600\">বাংলা ট্রিবিউন</a></p>",
-      "category": "অর্থনীতি",
-      "tags": [
-        "বাংলা ট্রিবিউন"
-      ],
-      "image": "img/%E0%A6%AC%E0%A6%BF%E0%A6%B6%E0%A7%8D%E0%A6%AC%E0%A6%AC%E0%A6%BE%E0%A6%9C%E0%A6%BE%E0%A6%B0%E0%A7%87-%E0%A6%AC%E0%A6%BE%E0%A7%9C%E0%A6%B2%E0%A7%8B-%E0%A6%9C%E0%A7%8D%E0%A6%AC%E0%A6%BE%E0%A6%B2%E0%A6%BE%E0%A6%A8%E0%A6%BF-%E0%A6%A4%E0%A7%87%E0%A6%B2%E0%A7%87%E0%A6%B0-%E0%A6%A6%E0%A6%BE%E0%A6%AE.webp",
-      "og_image": "",
-      "editorial": false,
-      "imageCredit": "বাংলা ট্রিবিউন",
-      "imageSourceUrl": "",
-      "ogImageWidth": 0,
-      "ogImageHeight": 0,
-      "author": "ডেস্ক",
-      "published_at": "2026-12-09T02:45:10.116Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
-    },
-    {
-      "id": "rss4069f99c2ea8af",
-      "slug": "আকাশসীমা-লঙ্ঘনের-প্রতিবাদে-ভারতকে-কূটনৈ",
-      "title": "আকাশসীমা লঙ্ঘনের প্রতিবাদে ভারতকে কূটনৈতিক পত্র, অভিযোগ অস্বীকার দিল্লির",
-      "summary": "বাংলাদেশের আকাশসীমায় ভারতের ৯টি ড্রোন অনুপ্রবেশের ঘটনায় ঢাকায় নিযুক্ত দেশটির ভারপ্রাপ্ত হাইকমিশনার পবন বঢেকে তলব করেছে পররাষ্ট্র মন্ত্রণালয়। গতকাল মঙ্গলবার (৮ ডিসেম্বর) সকালে রাষ্ট্রীয় অতিথি ভবন পদ্মায় তাঁকে তলব করে ঘটনার ব্যাখ্যা চাওয়ার পাশাপাশি আনুষ্ঠানিক...",
-      "body": "<p>বাংলাদেশের আকাশসীমায় ভারতের ৯টি ড্রোন অনুপ্রবেশের ঘটনায় ঢাকায় নিযুক্ত দেশটির ভারপ্রাপ্ত হাইকমিশনার পবন বঢেকে তলব করেছে পররাষ্ট্র মন্ত্রণালয়। গতকাল মঙ্গলবার (৮ ডিসেম্বর) সকালে রাষ্ট্রীয় অতিথি ভবন পদ্মায় তাঁকে তলব করে ঘটনার ব্যাখ্যা চাওয়ার পাশাপাশি আনুষ্ঠানিক...</p>\n<!--BNE-ED--><div class=\"bne-editorial\" style=\"margin:22px 0;padding:14px 16px;border-left:4px solid #c8102e;background:#faf7f7;border-radius:0 6px 6px 0\"><div style=\"font-weight:700;color:#c8102e;margin-bottom:6px;font-size:.95em\">বাংলা নিউজ এডিশন — সম্পাদকীয় বিশ্লেষণ</div><p style=\"margin:0\">সার্বভৌমত্বের প্রশ্নে এমন অনাকাঙ্ক্ষিত অনুপ্রবেশ বাংলাদেশের জাতীয় নিরাপত্তার জন্য উদ্বেগজনক। দ্বিপাক্ষিক আস্থার সংকটে কূটনৈতিক আলোচনার পাশাপাশি আকাশসীমা সুরক্ষায় সক্ষমতা বাড়ানো জরুরি। প্রতিবেশী রাষ্ট্রগুলোর সাথে পারস্পরিক শ্রদ্ধা বজায় রাখা দীর্ঘমেয়াদী বন্ধুত্বের চাবিকাঠি।</p></div><!--/BNE-ED-->\n<p style=\"margin-top:20px;padding-top:14px;border-top:1px solid #e3e3e3;font-size:.94em;color:#444\">মূল খবর: <a href=\"https://www.bd-journal.com/bangladesh/316903/আকাশসীমা-লঙ্ঘনের-প্রতিবাদে-ভারতকে-কূটনৈতিক-পত্র-অভিযোগ-অস্বীকার-দিল্লির\" rel=\"nofollow noopener\" target=\"_blank\" style=\"color:#c8102e;text-decoration:none;font-weight:600\">বাংলাদেশ জার্নাল</a></p>",
-      "category": "আন্তর্জাতিক",
-      "tags": [
-        "বাংলাদেশ জার্নাল"
-      ],
-      "image": "img/rss4069f99c2ea8af-1200x630.jpg",
-      "og_image": "",
-      "editorial": false,
-      "imageCredit": "বাংলাদেশ জার্নাল",
-      "imageSourceUrl": "",
-      "ogImageWidth": 0,
-      "ogImageHeight": 0,
-      "author": "ডেস্ক",
-      "published_at": "2026-12-09T02:30:00.592Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
-    },
-    {
-      "id": "rss7722734b48bd09",
-      "slug": "রাজধানী-থেকে-আ-লীগ-নেতা-নূহ-উল-আলম-আটক",
-      "title": "রাজধানী থেকে আ.লীগ নেতা নূহ-উল-আলম আটক",
-      "summary": "রাজধানীর কলাবাগান এলাকা থেকে কার্যক্রম নিষিদ্ধ আওয়ামী লীগের সাবেক সভাপতিমণ্ডলীর সদস্য ও উপদেষ্টা পরিষদের সদস্য নূহ-উল-আলম লেনিনকে আটক করেছে পুলিশ। গতকাল মঙ্গলবার (৮ ডিসেম্বর) রাতে কলাবাগানের লেক সার্কাস রোডের বাসায় অভিযান চালিয়ে তাঁকে পুলিশ হেফাজতে...",
-      "body": "<p>রাজধানীর কলাবাগান এলাকা থেকে কার্যক্রম নিষিদ্ধ আওয়ামী লীগের সাবেক সভাপতিমণ্ডলীর সদস্য ও উপদেষ্টা পরিষদের সদস্য নূহ-উল-আলম লেনিনকে আটক করেছে পুলিশ। গতকাল মঙ্গলবার (৮ ডিসেম্বর) রাতে কলাবাগানের লেক সার্কাস রোডের বাসায় অভিযান চালিয়ে তাঁকে পুলিশ হেফাজতে...</p>\n<!--BNE-ED--><div class=\"bne-editorial\" style=\"margin:22px 0;padding:14px 16px;border-left:4px solid #c8102e;background:#faf7f7;border-radius:0 6px 6px 0\"><div style=\"font-weight:700;color:#c8102e;margin-bottom:6px;font-size:.95em\">বাংলা নিউজ এডিশন — সম্পাদকীয় বিশ্লেষণ</div><p style=\"margin:0\">রাজনৈতিক অস্থিরতার এই সময়ে প্রভাবশালী নেতাদের আটক স্থানীয় জনমনে এক ধরনের স্বস্তি ও প্রত্যাশার জন্ম দিচ্ছে। আইনের শাসন প্রতিষ্ঠায় নিরপেক্ষ প্রক্রিয়া চলমান রাখা জরুরি, যাতে সাধারণ মানুষ বিচার ব্যবস্থার ওপর পূর্ণ আস্থা বজায় রাখতে পারে।</p></div><!--/BNE-ED-->\n<p style=\"margin-top:20px;padding-top:14px;border-top:1px solid #e3e3e3;font-size:.94em;color:#444\">মূল খবর: <a href=\"https://www.bd-journal.com/bangladesh/316904/রাজধানী-থেকে-আ.লীগ-নেতা-নূহ-উল-আলম-আটক\" rel=\"nofollow noopener\" target=\"_blank\" style=\"color:#c8102e;text-decoration:none;font-weight:600\">বাংলাদেশ জার্নাল</a></p>",
-      "category": "সারাদেশ",
-      "tags": [
-        "বাংলাদেশ জার্নাল"
-      ],
-      "image": "img/rss7722734b48bd09-1200x630.jpg",
-      "og_image": "",
-      "editorial": false,
-      "imageCredit": "বাংলাদেশ জার্নাল",
-      "imageSourceUrl": "",
-      "ogImageWidth": 0,
-      "ogImageHeight": 0,
-      "author": "ডেস্ক",
-      "published_at": "2026-12-09T02:30:00.513Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
-    },
-    {
-      "id": "rss667594c76e6f6f",
-      "slug": "ভাইস-চ্যান্সেলরস-অ্যাওয়ার্ড-পেলেন-৭-শিক্",
-      "title": "ভাইস-চ্যান্সেলর’স অ্যাওয়ার্ড পেলেন ৭ শিক্ষক",
-      "summary": "গবেষণায় বিশেষ অবদানের স্বীকৃতিস্বরূপ খুলনা বিশ্ববিদ্যালয়ের চারটি স্কুলের চার জন শিক্ষককে ভাইস-চ্যান্সেলর’স অ্যাওয়ার্ড-২০২৫ প্রদান করা হয়েছে। পাশাপাশি এবার প্রথমবারের মতো তিনটি স্কুলের তিন জন শিক্ষককে ভাইস-চ্যান্সেলর’স অ্যাওয়ার্ড ফর ইমার্জিং ফ্যাকাল্টি-২০২৫ প্রদান করা হলো। মঙ্গলবার (৮ ডিসেম্বর) বেলা ",
-      "body": "<p>গবেষণায় বিশেষ অবদানের স্বীকৃতিস্বরূপ খুলনা বিশ্ববিদ্যালয়ের চারটি স্কুলের চার জন শিক্ষককে ভাইস-চ্যান্সেলর’স অ্যাওয়ার্ড-২০২৫ প্রদান করা হয়েছে। পাশাপাশি এবার প্রথমবারের মতো তিনটি স্কুলের তিন জন শিক্ষককে ভাইস-চ্যান্সেলর’স অ্যাওয়ার্ড ফর ইমার্জিং ফ্যাকাল্টি-২০২৫ প্রদান করা হলো। মঙ্গলবার (৮ ডিসেম্বর) বেলা </p>\n<!--BNE-ED--><div class=\"bne-editorial\" style=\"margin:22px 0;padding:14px 16px;border-left:4px solid #c8102e;background:#faf7f7;border-radius:0 6px 6px 0\"><div style=\"font-weight:700;color:#c8102e;margin-bottom:6px;font-size:.95em\">বাংলা নিউজ এডিশন — সম্পাদকীয় বিশ্লেষণ</div><p style=\"margin:0\">শিক্ষক ও গবেষকদের এমন স্বীকৃতি উচ্চশিক্ষার মানোন্নয়নে মেধা চর্চার নতুন পথ তৈরি করবে। শিক্ষার্থীদের জন্য এটি মানসম্মত গবেষণায় যুক্ত হওয়ার অনুপ্রেরণা, আর অভিভাবকদের জন্য আশার বার্তা যে, প্রতিষ্ঠানটি সৃজনশীল শিক্ষার পরিবেশ বজায় রাখছে।</p></div><!--/BNE-ED-->\n<p style=\"margin-top:20px;padding-top:14px;border-top:1px solid #e3e3e3;font-size:.94em;color:#444\">মূল খবর: <a href=\"https://www.banglatribune.com/educations/986173/%E0%A6%AD%E0%A6%BE%E0%A6%87%E0%A6%B8-%E0%A6%9A%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%A8%E0%A7%8D%E0%A6%B8%E0%A7%87%E0%A6%B2%E0%A6%B0%E2%80%99%E0%A6%B8-%E0%A6%85%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%93%E0%A7%9F%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%A1-%E0%A6%AA%E0%A7%87%E0%A6%B2%E0%A7%87%E0%A6%A8-%E0%A7%AD-%E0%A6%B6%E0%A6%BF%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A6%95\" rel=\"nofollow noopener\" target=\"_blank\" style=\"color:#c8102e;text-decoration:none;font-weight:600\">বাংলা ট্রিবিউন</a></p>",
-      "category": "শিক্ষা",
-      "tags": [
-        "বাংলা ট্রিবিউন"
-      ],
-      "image": "img/%E0%A6%AD%E0%A6%BE%E0%A6%87%E0%A6%B8-%E0%A6%9A%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%A8%E0%A7%8D%E0%A6%B8%E0%A7%87%E0%A6%B2%E0%A6%B0%E0%A6%B8-%E0%A6%85%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%93%E0%A7%9F%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%A1-%E0%A6%AA%E0%A7%87%E0%A6%B2%E0%A7%87%E0%A6%A8-%E0%A7%AD-%E0%A6%B6%E0%A6%BF%E0%A6%95%E0%A7%8D.webp",
-      "og_image": "",
-      "editorial": false,
-      "imageCredit": "বাংলা ট্রিবিউন",
-      "imageSourceUrl": "",
-      "ogImageWidth": 0,
-      "ogImageHeight": 0,
-      "author": "ডেস্ক",
-      "published_at": "2026-12-09T02:30:00.493Z",
-      "updated_at": "2026-12-10T19:31:11.339Z"
+      "updated_at": "2026-12-10T20:46:08.762Z"
     }
   ],
   "ogSlugs": [
